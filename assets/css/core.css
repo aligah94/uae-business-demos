@@ -1,6 +1,6 @@
 /* ============================================================
-   core.css — Minimal Shared Reset, A11y, Bidi & View Transitions
-   Every demo world defines its own completely distinct visual CSS.
+   core.css — V3 Shared Reset, A11y, Bidi, Reveals & Preloaders
+   Zero card-soup defaults. Each world supplies its own pure system.
    ============================================================ */
 
 @media (prefers-reduced-motion: no-preference) {
@@ -23,11 +23,12 @@ body {
   margin: 0;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
 }
 
 section[id] {
-  scroll-margin-top: 84px;
+  scroll-margin-top: 88px;
 }
 
 [dir="ltr"] {
@@ -67,65 +68,111 @@ button, a {
 }
 
 .icon {
-  width: 18px;
-  height: 18px;
+  width: 16px;
+  height: 16px;
   flex-shrink: 0;
   display: inline-block;
 }
 
-/* Shared subtle film grain layer (GPU cheap static SVG data-URI) */
-.film-grain {
+/* Preloaders: hidden by default (safe for No-JS & reduced-motion) */
+.preloader {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.js-ready:not(.preloader-done) .preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: all;
+    transition: opacity 420ms cubic-bezier(0.16, 1, 0.3, 1), visibility 420ms;
+  }
+
+  html.js-ready.preloader-leaving .preloader {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  html.js-ready.preloader-done .preloader {
+    display: none;
+  }
+}
+
+/* PROUD-style calm, slow reveals — ONLY when JS is active & motion allowed */
+@media (prefers-reduced-motion: no-preference) {
+  html.js-ready .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 850ms cubic-bezier(0.16, 1, 0.3, 1),
+                transform 850ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html.js-ready .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  html.js-ready .reveal-d1 { transition-delay: 110ms; }
+  html.js-ready .reveal-d2 { transition-delay: 220ms; }
+}
+
+/* Scroll-revealed sticky mobile bar: hidden cleanly at top when JS active */
+.mobile-sticky-bar {
   position: fixed;
-  inset: 0;
-  z-index: 90;
-  pointer-events: none;
-  opacity: 0.032;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 160px 160px;
+  bottom: 12px;
+  inset-inline: 12px;
+  z-index: 80;
+  display: flex;
+  justify-content: center;
+  transition: opacity 320ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Entrance reveals — ONLY hidden when JS adds .js-ready on <html> */
-html.js-ready .reveal {
+html.js-ready body:not(.scrolled-past-hero) .mobile-sticky-bar {
   opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 680ms cubic-bezier(0.22, 1, 0.36, 1),
-              transform 680ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(18px);
+  pointer-events: none;
 }
 
-html.js-ready .reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+@media (min-width: 900px) {
+  .mobile-sticky-bar {
+    display: none !important;
+  }
 }
-
-html.js-ready .reveal-delay-1 { transition-delay: 80ms; }
-html.js-ready .reveal-delay-2 { transition-delay: 160ms; }
-html.js-ready .reveal-delay-3 { transition-delay: 240ms; }
 
 /* Strict reduced-motion override */
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html {
+    scroll-behavior: auto;
+  }
+  .preloader {
+    display: none !important;
+  }
   html.js-ready .reveal {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
   }
-  .marquee-track,
-  .aurora-orb,
-  .beacon-dot {
+  .marquee-track {
     animation: none !important;
   }
-  .film-grain {
-    display: none;
+  .mobile-sticky-bar {
+    transition: none !important;
+  }
+  [data-scroll-parallax] {
+    transform: none !important;
   }
 }
 
 /* Print clean */
 @media print {
-  .film-grain,
-  .mobile-dock,
+  .preloader,
+  .mobile-sticky-bar,
   .floating-nav,
-  .scroll-progress,
-  .marquee-wrap {
+  .marquee-band {
     display: none !important;
   }
   body {
