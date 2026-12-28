@@ -3,247 +3,245 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IMEX Car Service — Al Darari, Sharjah (Unofficial Demo Concept)</title>
-  <meta name="description" content="Unofficial demo concept for IMEX Car Service on University City Road, Al Darari Commercial, Sharjah. Verified public hours, phone, rating, founder history, and directions.">
+  <title>IMEX Car Service — Al Darari, Sharjah (Telemetry HUD Demo)</title>
+  <meta name="description" content="Unofficial telemetry demo concept for IMEX Car Service (ايمكس لخدمة السيارات) at Al Darari Commercial, University City Rd, Sharjah. Founded 2020 by Huda Mohammed Al Matroushi.">
   <meta property="og:title" content="IMEX Car Service — Al Darari, Sharjah">
-  <meta property="og:description" content="Auto maintenance workshop in Sharjah founded in 2020 by Huda Al Matroushi. Call +971 50 255 2263.">
+  <meta property="og:description" content="Car maintenance workshop in Sharjah founded 2020 by Huda Mohammed Al Matroushi. 4.3/5 (84 reviews). Split shifts Sat–Thu; Fri closed.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="../assets/images/workshop-hero.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/themes.css">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <link rel="stylesheet" href="../assets/css/workshop.css">
 </head>
-<!--
-  ONE-SENTENCE BRIEF:
-  For Sharjah drivers searching Google on mobile for a reliable auto workshop, surface the Al Darari
-  location, split-shift hours, and founder-led credibility so they feel technical trust and tap
-  Call Workshop (+971 50 255 2263) within 10 seconds.
-  REFERENCE ANCHOR: Ace Hotel location pages.
--->
-<body class="theme-workshop" data-page="workshop">
+<body data-page="workshop">
 
-  <!-- 1. Sticky Top Bar -->
-  <header class="topbar" role="banner">
-    <div class="container topbar-inner">
-      <a class="topbar-brand" href="#hero" data-i18n="workshop.shortName">IMEX Car Service</a>
-      <nav class="topbar-actions" aria-label="Primary actions">
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar"></div></div>
+
+  <!-- Industrial Smoked-Glass HUD Topbar -->
+  <header class="floating-nav" role="banner">
+    <div class="smoked-glass hud-bar glass-interactive">
+      <a class="hud-brand" href="#hero">
+        <span class="hud-mark" aria-hidden="true">SHJ</span>
+        <span class="hud-name" data-i18n="ws.shortName">IMEX Auto</span>
+      </a>
+      <span class="hud-coords-desktop" dir="ltr">25.3225° N · 55.3940° E</span>
+      <nav class="hud-actions" aria-label="Quick actions">
         <button type="button" class="btn-lang" id="lang-toggle" aria-label="Switch language to Arabic" aria-pressed="false">
           <span class="lang-label">العربية</span>
         </button>
-        <a class="btn btn-primary btn-sm" href="tel:+971502552263" aria-label="Call IMEX Car Service">
+        <a class="btn-hud btn-vermilion" href="tel:+971502552263">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span data-i18n="cta.callShort">Call</span>
+          <span data-i18n="cta.call">Call</span>
         </a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- 2. Hero -->
-    <section id="hero" class="hero" aria-labelledby="hero-title">
-      <img class="hero-media" src="../assets/images/workshop-hero.jpg" width="1440" height="960" alt="Illustrative stock photograph of a mechanic working next to an engine stand inside a bright auto workshop" fetchpriority="high" decoding="async">
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <p class="eyebrow hero-eyebrow" data-i18n="workshop.eyebrow">Auto Workshop · Al Darari, Sharjah</p>
-        <h1 id="hero-title" class="hero-title" data-i18n="workshop.heroTitle">IMEX Car Service</h1>
-        <p class="hero-lead" data-i18n="workshop.heroLead">18/1, 60 Street, Al Darari Commercial, University City Road — Sharjah.</p>
-        <div class="hero-chips" aria-label="Verified rating and hours summary">
-          <span class="chip">
-            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
-            <span><strong dir="ltr">4.3 / 5</strong> (<span data-i18n="workshop.reviewsChip">84 reviews</span>)</span>
-          </span>
-          <span class="chip">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span data-i18n="workshop.hoursChip">Sat–Thu · 9 AM–1 PM &amp; 4–9 PM · Fri Closed</span>
-          </span>
+    <!-- SCENE 1: Scroll-Expanding Aperture Hero -->
+    <section id="hero" class="ws-hero" data-scroll-stage aria-labelledby="ws-title">
+      <div class="ws-hero-top">
+        <div class="ws-tag-row">
+          <span class="spec-tag" data-i18n="ws.eyebrow">Auto Workshop · Sharjah</span>
+          <span class="spec-tag spec-tag--steel mono" dir="ltr">EST. 2020</span>
         </div>
-        <div class="hero-ctas hero-ctas--three">
-          <a class="btn btn-primary" href="tel:+971502552263">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span data-i18n="cta.callWorkshop">Call Workshop</span>
-          </a>
-          <a class="btn btn-secondary-light" href="https://wa.me/971502552263" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            <span data-i18n="cta.whatsapp">WhatsApp</span>
-          </a>
-          <a class="btn btn-secondary-light" href="https://www.google.com/maps/search/?api=1&amp;query=25.322485,55.394035" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-            <span data-i18n="cta.directions">Directions</span>
-          </a>
-        </div>
-        <p class="hero-photo-note" data-i18n="common.heroIllustrative">Illustrative stock photo via Pexels — not actual business premises.</p>
+        <h1 id="ws-title" class="ws-title">
+          <span data-i18n="ws.titleLine1">IMEX</span><br>
+          <span class="accent" data-i18n="ws.titleLine2">Car Service</span>
+        </h1>
+        <p class="ws-hero-address" data-i18n="ws.heroSub">18/1, 60 Street, Al Darari Commercial, University City Road, Sharjah · <span dir="rtl">ايمكس لخدمة السيارات</span></p>
       </div>
-    </section>
 
-    <!-- 3. Verified Facts Strip -->
-    <section id="facts" class="facts" aria-labelledby="facts-heading">
-      <div class="container">
-        <h2 id="facts-heading" class="sr-only" data-i18n="common.factsHeading">Verified Business Facts</h2>
-        <dl class="facts-grid">
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.ratingLabel">Public Rating</dt>
-            <dd class="fact-value">
-              <span class="big-num" dir="ltr">4.3</span>
-              <span class="fact-sub" data-i18n="workshop.ratingSub">Out of 5 · 84 public reviews</span>
-            </dd>
-          </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="workshop.estLabel">Established</dt>
-            <dd class="fact-value">
-              <span class="big-num" dir="ltr">2020</span>
-              <span class="fact-sub" data-i18n="workshop.estSub">Sharjah · Split shift Sat–Thu</span>
-            </dd>
-          </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.phoneLabel">Phone &amp; WhatsApp</dt>
-            <dd class="fact-value">
-              <a class="fact-link" href="tel:+971502552263" dir="ltr">+971 50 255 2263</a>
-              <span class="fact-sub" data-i18n="common.mobileVerified">Verified UAE mobile listing</span>
-            </dd>
-          </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.addressLabel">Location</dt>
-            <dd class="fact-value">
-              <span class="fact-strong" data-i18n="workshop.addrShort">Al Darari Commercial, Sharjah</span>
-              <span class="fact-sub" data-i18n="workshop.addrSub">18/1, 60 St · University City Rd</span>
-            </dd>
-          </div>
-        </dl>
-      </div>
-    </section>
+      <div class="ws-aperture-wrap">
+        <img class="ws-aperture-img" src="../assets/images/workshop-hero.jpg" width="1440" height="960" fetchpriority="high" decoding="async" alt="Illustrative Pexels stock photo of an automotive technician working inside a service garage">
+        <div class="ws-aperture-scrim" aria-hidden="true"></div>
+        <span class="bracket bracket--tl" aria-hidden="true"></span>
+        <span class="bracket bracket--tr" aria-hidden="true"></span>
+        <span class="bracket bracket--bl" aria-hidden="true"></span>
+        <span class="bracket bracket--br" aria-hidden="true"></span>
 
-    <!-- 4. About / What to Expect -->
-    <section id="about" class="about" aria-labelledby="about-heading">
-      <div class="container about-grid">
-        <div class="about-header">
-          <p class="eyebrow" data-i18n="common.aboutEyebrow">What to Expect</p>
-          <h2 id="about-heading" class="section-title" data-i18n="workshop.aboutTitle">Independent car maintenance garage founded in Sharjah in 2020.</h2>
-        </div>
-        <div class="about-body">
-          <p data-i18n="workshop.aboutP1">IMEX Car Service (ايمكس لخدمة السيارات) was founded in 2020 by Huda Mohammed Al Matroushi, reported by The National and DubiCars as the first Emirati woman to own and operate a car maintenance garage in Sharjah.</p>
-          <p data-i18n="workshop.aboutP2">Public profiles describe a straightforward operating philosophy centered on explaining vehicle faults clearly and outlining required maintenance work before proceeding. The workshop operates a split daily schedule from Saturday through Thursday and is closed on Fridays.</p>
-          <div class="about-note" role="note">
-            <p class="eyebrow" data-i18n="common.beforeVisit">Before You Visit</p>
-            <p data-i18n="workshop.aboutNote">No official service rate card, supported-brand list, or online booking page is published. Call or WhatsApp the workshop directly to confirm diagnostics, parts availability, pricing, and drop-off times between the 9:00 AM–1:00 PM and 4:00 PM–9:00 PM shifts.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Photo Gallery (Illustrative Stock, Disclosed) -->
-    <section id="gallery" class="gallery" aria-labelledby="gallery-heading">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-i18n="common.galleryEyebrow">Workshop Reference</p>
-            <h2 id="gallery-heading" class="section-title" data-i18n="workshop.galleryTitle">Illustrative Auto Maintenance Photography</h2>
-          </div>
-          <p class="gallery-disclosure" data-i18n="common.galleryDisclosure">Illustrative stock photography (Pexels License) — not photographs of actual business premises.</p>
-        </div>
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <img src="../assets/images/workshop-g1.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of an automotive engine and bay on a hydraulic lift">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/auto-repair-workshop-20872015/" target="_blank" rel="noopener noreferrer">Pexels #20872015</a></figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <img src="../assets/images/workshop-g2.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of a white sedan raised on a service lift inside a modern garage">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/car-in-an-auto-repair-garage-15489246/" target="_blank" rel="noopener noreferrer">Pexels #15489246</a></figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <img src="../assets/images/workshop-g3.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of suspension maintenance work inside a repair bay">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/mechanics-at-a-car-garage-15489247/" target="_blank" rel="noopener noreferrer">Pexels #15489247</a></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Visit Section -->
-    <section id="visit" class="visit" aria-labelledby="visit-heading">
-      <div class="container visit-grid">
-        <div class="visit-details">
-          <p class="eyebrow" data-i18n="common.visitEyebrow">Plan Your Visit</p>
-          <h2 id="visit-heading" class="section-title" data-i18n="common.visitTitle">Hours, Address &amp; Direct Contact</h2>
-          <dl class="visit-list">
-            <div>
-              <dt class="eyebrow" data-i18n="common.addressLabel">Address</dt>
-              <dd data-i18n="workshop.fullAddress">18/1, 60 Street, Al Darari Commercial, University City Road, Sharjah, UAE</dd>
+        <div class="ws-hero-hud">
+          <div class="hud-telemetry-strip">
+            <div class="telemetry-cell">
+              <p class="telemetry-label" data-i18n="common.ratingLabel">Rating</p>
+              <p class="telemetry-val telemetry-val--hot" dir="ltr">4.3 / 5</p>
             </div>
-            <div>
-              <dt class="eyebrow" data-i18n="workshop.coordsLabel">Map Coordinates (2GIS)</dt>
-              <dd dir="ltr">25.322485° N, 55.394035° E</dd>
+            <div class="telemetry-cell">
+              <p class="telemetry-label" data-i18n="ws.reviewsLabel">Reviews</p>
+              <p class="telemetry-val" dir="ltr">84</p>
             </div>
-            <div>
-              <dt class="eyebrow" data-i18n="common.phoneLabel">Phone &amp; WhatsApp</dt>
-              <dd><a class="visit-phone" href="tel:+971502552263" dir="ltr">+971 50 255 2263</a></dd>
+            <div class="telemetry-cell">
+              <p class="telemetry-label" data-i18n="ws.friLabel">Friday</p>
+              <p class="telemetry-val" data-i18n="common.closed">Closed</p>
             </div>
-          </dl>
-          <div class="visit-ctas visit-ctas--three">
-            <a class="btn btn-primary" href="tel:+971502552263">
+          </div>
+
+          <div class="ws-cta-grid">
+            <a class="btn-hud btn-vermilion" href="tel:+971502552263">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <span data-i18n="cta.callWorkshop">Call Workshop</span>
+              <span data-i18n="ws.callNow">Call +971 50 255 2263</span>
             </a>
-            <a class="btn btn-secondary" href="https://wa.me/971502552263" target="_blank" rel="noopener noreferrer">
+            <a class="btn-hud btn-ghost" href="https://wa.me/971502552263" target="_blank" rel="noopener noreferrer">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
               <span data-i18n="cta.whatsapp">WhatsApp</span>
             </a>
-            <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=25.322485,55.394035" target="_blank" rel="noopener noreferrer">
+            <a class="btn-hud btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=25.322485,55.394035" target="_blank" rel="noopener noreferrer">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-              <span data-i18n="cta.openMaps">Open in Google Maps</span>
+              <span data-i18n="cta.directions">Directions</span>
             </a>
           </div>
+          <p class="ws-credit" data-i18n="common.heroIllustrative">Illustrative stock photo via Pexels — not actual business premises.</p>
         </div>
-        <div class="visit-hours">
-          <h3 class="eyebrow" data-i18n="common.weeklyHours">Verified Weekly Hours</h3>
-          <table class="hours-table">
-            <caption class="sr-only">Opening hours for IMEX Car Service</caption>
-            <tbody>
-              <tr><th scope="row" data-i18n="day.mon">Monday</th><td dir="ltr">9:00 AM – 1:00 PM, 4:00 – 9:00 PM</td></tr>
-              <tr><th scope="row" data-i18n="day.tue">Tuesday</th><td dir="ltr">9:00 AM – 1:00 PM, 4:00 – 9:00 PM</td></tr>
-              <tr><th scope="row" data-i18n="day.wed">Wednesday</th><td dir="ltr">9:00 AM – 1:00 PM, 4:00 – 9:00 PM</td></tr>
-              <tr><th scope="row" data-i18n="day.thu">Thursday</th><td dir="ltr">9:00 AM – 1:00 PM, 4:00 – 9:00 PM</td></tr>
-              <tr class="hours-highlight"><th scope="row" data-i18n="day.fri">Friday</th><td data-i18n="common.closed">Closed</td></tr>
-              <tr><th scope="row" data-i18n="day.sat">Saturday</th><td dir="ltr">9:00 AM – 1:00 PM, 4:00 – 9:00 PM</td></tr>
-              <tr><th scope="row" data-i18n="day.sun">Sunday</th><td dir="ltr">9:00 AM – 1:00 PM, 4:00 – 9:00 PM</td></tr>
-            </tbody>
-          </table>
-          <p class="hours-disclaimer" data-i18n="common.hoursNote">Hours reflect public directory listings and may change on public holidays. Call ahead to confirm.</p>
+      </div>
+    </section>
+
+    <!-- SCENE 2: Verified Founder Heritage Press Stage -->
+    <section id="story" class="heritage-section" aria-labelledby="heritage-title">
+      <div class="smoked-glass heritage-card glass-interactive reveal">
+        <p class="heritage-year mono" aria-hidden="true">2020</p>
+        <div class="heritage-copy">
+          <p class="tile-kicker" data-i18n="ws.heritageKicker">Verified Milestone · Sharjah</p>
+          <h2 id="heritage-title" data-i18n="ws.heritageTitle">Founded in 2020 by Huda Mohammed Al Matroushi.</h2>
+          <p data-i18n="ws.heritageP1">Per reporting by The National and DubiCars, IMEX Car Service was founded in Sharjah in 2020 by Huda Mohammed Al Matroushi — reported as the first Emirati woman to own and operate a car maintenance garage in Sharjah.</p>
+          <p data-i18n="ws.heritageP2">No official website, price list, or itemized service catalog is published online. Call or WhatsApp directly to confirm inspection availability and timing between split shifts.</p>
+          <div class="press-row">
+            <a class="press-chip" href="https://www.thenationalnews.com/uae/transport/sharjah-s-first-female-emirati-car-mechanic-on-how-she-s-changing-the-car-repair-business-1.1201624" target="_blank" rel="noopener noreferrer" data-i18n="ws.srcNational">Read The National Report →</a>
+            <a class="press-chip" href="https://www.dubicars.com/news/emirati-womens-day-2026-huda-al-matroushi.html" target="_blank" rel="noopener noreferrer" data-i18n="ws.srcDubiCars">Read DubiCars Feature →</a>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- SCENE 3: Horizontal Swipe / Parallax Reference Reel -->
+    <section id="reel" class="reel-section" aria-labelledby="reel-title">
+      <div class="reel-head reveal">
+        <div>
+          <p class="tile-kicker" data-i18n="ws.reelKicker">Illustrative Workshop Frames</p>
+          <h2 id="reel-title" data-i18n="ws.reelTitle">Reference Visual Deck</h2>
+        </div>
+        <p class="reel-hint" data-i18n="ws.reelHint">Swipe sideways on mobile · Scrubs on desktop</p>
+      </div>
+      <div class="reel-viewport">
+        <div class="reel-track" data-h-reel>
+          <figure class="smoked-glass reel-card">
+            <div class="reel-img-wrap">
+              <img src="../assets/images/workshop-g1.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative Pexels stock photo of an auto repair garage bay">
+              <span class="reel-code">REF_01</span>
+            </div>
+            <figcaption class="reel-meta"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/auto-repair-workshop-20872015/" target="_blank" rel="noopener noreferrer">Pexels #20872015</a></figcaption>
+          </figure>
+          <figure class="smoked-glass reel-card">
+            <div class="reel-img-wrap">
+              <img src="../assets/images/workshop-g2.jpg" width="960" height="720" decoding="async" alt="Illustrative Pexels stock photo of a vehicle inside a maintenance workshop">
+              <span class="reel-code">REF_02</span>
+            </div>
+            <figcaption class="reel-meta"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/car-in-an-auto-repair-garage-15489246/" target="_blank" rel="noopener noreferrer">Pexels #15489246</a></figcaption>
+          </figure>
+          <figure class="smoked-glass reel-card">
+            <div class="reel-img-wrap">
+              <img src="../assets/images/workshop-g3.jpg" width="960" height="720" decoding="async" alt="Illustrative Pexels stock photo of technicians working inside an auto garage">
+              <span class="reel-code">REF_03</span>
+            </div>
+            <figcaption class="reel-meta"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/mechanics-at-a-car-garage-15489247/" target="_blank" rel="noopener noreferrer">Pexels #15489247</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 4: Telemetry Bento + Visual Split-Shift Timeline -->
+    <section id="visit" class="ws-bento-section" aria-label="Workshop schedule and contact">
+      <div class="ws-bento-grid">
+        <article class="smoked-glass ws-tile t-shift glass-interactive reveal">
+          <div>
+            <p class="tile-kicker" data-i18n="ws.shiftKicker">Split-Shift Schedule · Sat–Thu</p>
+            <p class="ws-note" style="margin-top:6px" data-i18n="ws.shiftDesc">Daily hours split across morning and evening blocks. Midday break 13:00–16:00. Closed every Friday.</p>
+          </div>
+          <div>
+            <div class="shift-track" role="img" aria-label="Morning open 9 AM to 1 PM, midday break 1 PM to 4 PM, evening open 4 PM to 9 PM">
+              <span class="shift-seg shift-seg--on" dir="ltr">09–13</span>
+              <span class="shift-seg shift-seg--off" data-i18n="ws.breakShort">Break</span>
+              <span class="shift-seg shift-seg--on" dir="ltr">16–21</span>
+            </div>
+            <div class="shift-legend" dir="ltr"><span>09:00</span><span>13:00</span><span>16:00</span><span>21:00</span></div>
+          </div>
+          <div class="ws-inner-box">
+            <ul class="hours-rows">
+              <li><span data-i18n="day.satThu">Sat – Thu</span><span class="mono" dir="ltr">09:00–13:00 · 16:00–21:00</span></li>
+              <li class="fri-closed"><span data-i18n="day.fri">Friday</span><span data-i18n="common.closed">Closed</span></li>
+            </ul>
+          </div>
+          <p class="ws-note" data-i18n="common.hoursNote">Hours reflect public directory listings and may change on holidays. Call ahead to confirm.</p>
+        </article>
+
+        <article class="smoked-glass ws-tile t-rating glass-interactive reveal reveal-delay-1" data-tilt>
+          <p class="tile-kicker" data-i18n="common.ratingLabel">Public Rating</p>
+          <div>
+            <p class="ws-big-num" dir="ltr">4.3</p>
+            <p class="ws-note" data-i18n="ws.ratingFull">Out of 5 across 84 public reviews</p>
+          </div>
+        </article>
+
+        <article class="smoked-glass ws-tile t-contact glass-interactive reveal reveal-delay-2" data-tilt>
+          <p class="tile-kicker" data-i18n="common.phoneLabel">Phone &amp; WhatsApp</p>
+          <a class="ws-phone" href="tel:+971502552263" dir="ltr">+971 50 255 2263</a>
+          <div class="ws-btn-row">
+            <a class="btn-hud btn-vermilion" href="tel:+971502552263" data-i18n="cta.callWorkshop">Call Workshop</a>
+            <a class="btn-hud btn-ghost" href="https://wa.me/971502552263" target="_blank" rel="noopener noreferrer" data-i18n="cta.whatsapp">WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="smoked-glass ws-tile t-addr glass-interactive reveal reveal-delay-1">
+          <p class="tile-kicker" data-i18n="common.addressLabel">Location &amp; GPS Pin</p>
+          <div class="ws-inner-box">
+            <p style="margin:0;font-weight:700;color:var(--ink)" data-i18n="ws.addrMain">18/1, 60 Street, Al Darari Commercial</p>
+            <p class="ws-note" data-i18n="ws.addrDetail">University City Road, Sharjah, UAE</p>
+            <p class="ws-note mono" style="margin-top:6px;color:#FF8C69" dir="ltr">25.322485° N, 55.394035° E</p>
+          </div>
+          <a class="btn-hud btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=25.322485,55.394035" target="_blank" rel="noopener noreferrer" data-i18n="cta.openMaps">Open in Google Maps</a>
+        </article>
+
+        <article class="smoked-glass ws-tile t-credits glass-interactive reveal reveal-delay-2">
+          <p class="tile-kicker" data-i18n="common.disclosureEyebrow">Honesty &amp; Media Disclosure</p>
+          <p class="ws-note" data-i18n="ws.omittedNote">Unverified details — prices, service list, supported brands, warranty, towing, bay count, staff beyond founder, and testimonials — are omitted. All 4 photos are illustrative Pexels stock images, not actual premises.</p>
+          <p class="ws-note"><a href="../sources/#workshop" data-i18n="common.sourcesLink">View Verified Sources &amp; Photo Credits →</a></p>
+        </article>
       </div>
     </section>
   </main>
 
-  <!-- 7. Footer -->
-  <footer class="footer" role="contentinfo">
-    <div class="container footer-inner">
-      <div>
-        <p class="footer-disclaimer" data-i18n="workshop.disclaimer">Unofficial demo concept — not the official website of IMEX Car Service.</p>
-        <p class="footer-meta" data-i18n="common.footerMeta">Built solely from publicly verified listings with illustrative Pexels stock photography. No prices, testimonials, staff names, or unverified services are shown.</p>
-      </div>
-      <nav class="footer-links" aria-label="Demo navigation">
-        <a href="../sources/#workshop" data-i18n="common.sourcesLink">Verified Sources</a>
-        <a href="../" data-i18n="common.allDemos">All 3 Demos</a>
-      </nav>
+  <footer class="ws-footer" role="contentinfo">
+    <div>
+      <strong data-i18n="ws.disclaimer">Unofficial demo concept — not the official website of IMEX Car Service.</strong>
+      <span data-i18n="common.footerSub">Built strictly from verified public sources with disclosed illustrative photography.</span>
     </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="../sources/#workshop" data-i18n="common.sourcesShort">Sources</a>
+      <a href="../" data-i18n="common.allDemos">All 3 Worlds</a>
+    </nav>
   </footer>
 
-  <!-- Mobile-only sticky bottom CTA bar -->
-  <nav class="mobile-cta-bar" aria-label="Quick contact actions">
-    <a class="mobile-cta mobile-cta-primary" href="tel:+971502552263">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      <span data-i18n="cta.callShort">Call</span>
-    </a>
-    <a class="mobile-cta" href="https://wa.me/971502552263" target="_blank" rel="noopener noreferrer">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-      <span data-i18n="cta.whatsapp">WhatsApp</span>
-    </a>
-    <a class="mobile-cta" href="https://www.google.com/maps/search/?api=1&amp;query=25.322485,55.394035" target="_blank" rel="noopener noreferrer">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-      <span data-i18n="cta.directions">Directions</span>
-    </a>
+  <!-- Floating Mobile HUD Dock -->
+  <nav class="mobile-dock" aria-label="Quick contact actions">
+    <div class="smoked-glass dock-inner">
+      <a class="dock-btn dock-btn--primary" href="tel:+971502552263">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span data-i18n="cta.call">Call</span>
+      </a>
+      <a class="dock-btn" href="https://wa.me/971502552263" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span data-i18n="cta.whatsapp">WhatsApp</span>
+      </a>
+      <a class="dock-btn" href="https://www.google.com/maps/search/?api=1&amp;query=25.322485,55.394035" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        <span data-i18n="cta.mapsShort">Maps</span>
+      </a>
+    </div>
   </nav>
 
+  <script src="../assets/js/motion.js" defer></script>
   <script src="../assets/js/i18n.js" defer></script>
 </body>
 </html>

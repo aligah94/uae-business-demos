@@ -3,125 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UAE Business Demo Collection — 3 Editorial Mobile-First Concepts</title>
-  <meta name="description" content="Three unofficial, mobile-first editorial demo websites built for real UAE businesses using publicly verified data only — Styles Plant Gents Salon, IMEX Car Service, and Satwa Falcon Cafeteria.">
-  <meta property="og:title" content="UAE Business Demo Collection — 3 Editorial Concepts">
-  <meta property="og:description" content="Salon, Auto Workshop, and 24-Hour Cafeteria demos built strictly from verified public UAE listings.">
+  <title>UAE Business Demos — 3 Distinct Digital Worlds (Unofficial Concepts)</title>
+  <meta name="description" content="Exhibition showcase of 3 distinct, award-inspired unofficial demo websites for real UAE businesses in Dubai and Sharjah — built strictly from verified public data.">
+  <meta property="og:title" content="UAE Business Demos — 3 Distinct Digital Worlds">
+  <meta property="og:description" content="Liquid Glass Salon (Dubai), Telemetry Auto Workshop (Sharjah), and 24/7 Poster Cafeteria (Dubai).">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="./assets/images/salon-hero.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/base.css">
-  <link rel="stylesheet" href="./assets/css/themes.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/core.css">
+  <link rel="stylesheet" href="./assets/css/index.css">
 </head>
-<body class="theme-index" data-page="index">
+<body data-page="index">
 
-  <header class="topbar" role="banner">
-    <div class="container topbar-inner">
-      <a class="topbar-brand" href="./">UAE Demo Collection</a>
-      <nav class="topbar-actions" aria-label="Primary navigation">
-        <a class="btn btn-secondary btn-sm" href="./sources/">Sources &amp; Audit</a>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="aurora-field" aria-hidden="true">
+    <div class="aurora-orb aurora-orb--gold"></div>
+    <div class="aurora-orb aurora-orb--red"></div>
+    <div class="aurora-orb aurora-orb--green"></div>
+  </div>
+
+  <header class="floating-nav" role="banner">
+    <div class="ex-glass nav-shell glass-interactive">
+      <a class="nav-title" href="./" data-i18n="idx.brand">UAE Demo Exhibition</a>
+      <nav class="nav-right" aria-label="Primary navigation">
+        <a class="nav-link" href="./sources/" data-i18n="common.sourcesShort">Sources</a>
+        <button type="button" class="btn-lang" id="lang-toggle" aria-label="Switch language to Arabic" aria-pressed="false">
+          <span class="lang-label">العربية</span>
+        </button>
       </nav>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="index-hero" aria-labelledby="index-title">
-      <div class="container">
-        <p class="eyebrow">Unofficial Concepts · Verified Public Data Only</p>
-        <h1 id="index-title" class="hero-title index-title">Three UAE businesses. Three distinct editorial sites.</h1>
-        <p class="index-lead">Built for nearby mobile searchers who need three answers in five seconds: what the business is, where it sits, and how to call or navigate right now. Zero invented prices, menus, testimonials, or staff claims.</p>
-      </div>
+  <main class="ex-main" id="main-content">
+    <section class="ex-hero">
+      <p class="ex-kicker" data-i18n="idx.kicker">v2 Redesign · Late 2026 Research Edition · Real UAE Data Only</p>
+      <h1 class="ex-h1" data-i18n="idx.title">Three businesses. Three distinct worlds.</h1>
+      <p class="ex-lead" data-i18n="idx.lead">Each unofficial demo uses its own bespoke typography, optical glass material, color system, and scroll choreography — never a recolored template. Zero invented prices, services, menus, or testimonials.</p>
     </section>
 
-    <section class="index-cards" aria-label="Demo websites">
-      <div class="container showcase-grid">
-
-        <article class="showcase-item showcase-salon">
-          <a class="showcase-img-link" href="./salon/" aria-label="Open Styles Plant Gents Salon demo">
-            <img src="./assets/images/salon-hero.jpg" width="1440" height="960" alt="Illustrative Pexels photo representing Styles Plant Gents Salon">
-          </a>
-          <div class="showcase-body">
-            <p class="eyebrow">01 · Gents Salon · Al Karama, Dubai</p>
-            <h2 class="showcase-title"><a href="./salon/">Styles Plant Gents Salon</a></h2>
-            <p class="showcase-meta">4.7 / 5 (85 reviews) · Daily, late hours · Mobile &amp; WhatsApp verified</p>
-            <p class="showcase-desc">Warm paper and brass editorial direction anchored on Aesop.com restraint. Call Now primary CTA with quieter WhatsApp and Directions actions.</p>
-            <div class="showcase-links">
-              <a class="btn btn-primary" href="./salon/">Open Salon Demo</a>
-              <a class="btn btn-secondary" href="./sources/#salon">Sources</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="showcase-item showcase-workshop">
-          <a class="showcase-img-link" href="./workshop/" aria-label="Open IMEX Car Service demo">
-            <img src="./assets/images/workshop-hero.jpg" width="1440" height="960" loading="lazy" alt="Illustrative Pexels photo representing IMEX Car Service">
-          </a>
-          <div class="showcase-body">
-            <p class="eyebrow">02 · Auto Workshop · Al Darari, Sharjah</p>
-            <h2 class="showcase-title"><a href="./workshop/">IMEX Car Service</a></h2>
-            <p class="showcase-meta">4.3 / 5 (84 reviews) · Est. 2020 · Mobile &amp; WhatsApp verified</p>
-            <p class="showcase-desc">Charcoal and safety-orange industrial direction anchored on Ace Hotel location pages. Surfaces split-shift hours and founder-led credibility.</p>
-            <div class="showcase-links">
-              <a class="btn btn-primary" href="./workshop/">Open Workshop Demo</a>
-              <a class="btn btn-secondary" href="./sources/#workshop">Sources</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="showcase-item showcase-restaurant">
-          <a class="showcase-img-link" href="./restaurant/" aria-label="Open Satwa Falcon Cafeteria demo">
-            <img src="./assets/images/restaurant-hero.jpg" width="1440" height="960" loading="lazy" alt="Illustrative Pexels photo representing Satwa Falcon Cafeteria">
-          </a>
-          <div class="showcase-body">
-            <p class="eyebrow">03 · 24-Hour Cafeteria · Al Satwa, Dubai</p>
-            <h2 class="showcase-title"><a href="./restaurant/">Satwa Falcon Cafeteria</a></h2>
-            <p class="showcase-meta">4.1 / 5 (1,628 reviews) · Open 24/7 · Landline only (WhatsApp omitted)</p>
-            <p class="showcase-desc">Deep green and cream one-pager anchored on Toast restaurant flows with a sticky mobile Call bar. Dish prices and WhatsApp intentionally omitted.</p>
-            <div class="showcase-links">
-              <a class="btn btn-primary" href="./restaurant/">Open Cafeteria Demo</a>
-              <a class="btn btn-secondary" href="./sources/#restaurant">Sources</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section class="index-principles" aria-labelledby="principles-title">
-      <div class="container">
-        <p class="eyebrow">Verification Standard</p>
-        <h2 id="principles-title" class="section-title">Strict zero-invention discipline across every route.</h2>
-        <div class="principles-grid">
-          <div>
-            <h3>Verified Facts Only</h3>
-            <p>Every address, phone number, hour, rating, review count, and founding date links directly to a public directory or press source in the audit table.</p>
-          </div>
-          <div>
-            <h3>Honest Omissions</h3>
-            <p>Unverified prices, menus, testimonials, staff names, and WhatsApp links are omitted rather than guessed. Satwa Falcon shows Call only.</p>
-          </div>
-          <div>
-            <h3>Disclosed Illustrative Photos</h3>
-            <p>All 12 photographs are licensed Pexels stock images, clearly disclosed in captions and the credits table so none is mistaken for actual premises.</p>
+    <section class="world-grid" aria-label="Demo websites">
+      <a class="world-card world-card--salon glass-interactive reveal" data-tilt href="./salon/">
+        <div class="world-media">
+          <img src="./assets/images/salon-hero.jpg" width="1440" height="960" loading="eager" decoding="async" alt="Illustrative Pexels photo representing Styles Plant Gents Salon">
+        </div>
+        <div class="world-scrim" aria-hidden="true"></div>
+        <div class="world-top">
+          <span class="world-badge" data-i18n="idx.w1Badge">01 · Liquid Glass</span>
+          <span class="world-badge" dir="ltr">4.7 ★</span>
+        </div>
+        <div class="world-body">
+          <div class="world-glass-box">
+            <h2 class="world-name" data-i18n="idx.w1Name">Styles Plant Gents Salon</h2>
+            <p class="world-meta" data-i18n="idx.w1Meta">Al Karama, Dubai · Pinned crossfade lookbook, Champagne Liquid Glass &amp; concentric bento.</p>
+            <span class="world-cta" data-i18n="idx.explore">Enter World →</span>
           </div>
         </div>
-      </div>
+      </a>
+
+      <a class="world-card world-card--workshop glass-interactive reveal reveal-delay-1" data-tilt href="./workshop/">
+        <div class="world-media">
+          <img src="./assets/images/workshop-hero.jpg" width="1440" height="960" loading="eager" decoding="async" alt="Illustrative Pexels photo representing IMEX Car Service">
+        </div>
+        <div class="world-scrim" aria-hidden="true"></div>
+        <div class="world-top">
+          <span class="world-badge" data-i18n="idx.w2Badge">02 · Telemetry HUD</span>
+          <span class="world-badge" dir="ltr">EST. 2020</span>
+        </div>
+        <div class="world-body">
+          <div class="world-glass-box">
+            <h2 class="world-name" data-i18n="idx.w2Name">IMEX Car Service</h2>
+            <p class="world-meta" data-i18n="idx.w2Meta">Al Darari, Sharjah · Scroll aperture hero, founder heritage stage, parallax reel &amp; split-shift bar.</p>
+            <span class="world-cta" data-i18n="idx.explore">Enter World →</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="world-card world-card--restaurant glass-interactive reveal reveal-delay-2" data-tilt href="./restaurant/">
+        <div class="world-media">
+          <img src="./assets/images/restaurant-hero.jpg" width="1440" height="960" loading="eager" decoding="async" alt="Illustrative Pexels photo representing Satwa Falcon Cafeteria">
+        </div>
+        <div class="world-scrim" aria-hidden="true"></div>
+        <div class="world-top">
+          <span class="world-badge" data-i18n="idx.w3Badge">03 · 24/7 Poster</span>
+          <span class="world-badge" dir="ltr">1,628 ★</span>
+        </div>
+        <div class="world-body">
+          <div class="world-glass-box">
+            <h2 class="world-name" data-i18n="idx.w3Name">Satwa Falcon Cafeteria</h2>
+            <p class="world-meta" data-i18n="idx.w3Meta">Al Satwa, Dubai · Kinetic ticker, sticky stacking photo deck &amp; cream finale. Landline only.</p>
+            <span class="world-cta" data-i18n="idx.explore">Enter World →</span>
+          </div>
+        </div>
+      </a>
     </section>
+
+    <aside class="ex-glass audit-strip glass-interactive reveal reveal-delay-2">
+      <p data-i18n="idx.auditNote">All 12 photographs are licensed illustrative Pexels stock images (0 real premises photos). Every factual claim is linked to public sources.</p>
+      <div class="audit-links">
+        <a class="audit-btn" href="./sources/" data-i18n="common.sourcesLink">View Verified Sources &amp; Credits →</a>
+      </div>
+    </aside>
   </main>
 
-  <footer class="footer" role="contentinfo">
-    <div class="container footer-inner">
-      <div>
-        <p class="footer-disclaimer">Unofficial demo concepts — none of these pages is an official business website.</p>
-        <p class="footer-meta">Created solely to evaluate mobile-first editorial web quality before outreach. Zero businesses have been contacted.</p>
-      </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="./sources/">Full Sources Table</a>
-      </nav>
-    </div>
+  <footer class="ex-footer" role="contentinfo">
+    <span data-i18n="idx.disclaimer">Unofficial demo concepts created for quality evaluation prior to outreach. Not affiliated with any listed business.</span>
+    <a href="./sources/" data-i18n="common.sourcesShort">Sources &amp; Media Credits</a>
   </footer>
 
+  <script src="./assets/js/motion.js" defer></script>
+  <script src="./assets/js/i18n.js" defer></script>
 </body>
 </html>

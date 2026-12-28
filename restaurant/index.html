@@ -3,236 +3,208 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Satwa Falcon Cafeteria — Al Satwa, Dubai (Unofficial Demo Concept)</title>
-  <meta name="description" content="Unofficial demo concept for Satwa Falcon Cafeteria, 79 308th Road, Al Satwa, Dubai. Open 24 hours daily. Call +971 4 321 3126 or get directions.">
-  <meta property="og:title" content="Satwa Falcon Cafeteria — Al Satwa, Dubai">
-  <meta property="og:description" content="24-hour neighbourhood cafeteria on 308th Road, Al Satwa, Dubai. Opened in 2010. Call +971 4 321 3126.">
+  <title>Satwa Falcon Cafeteria — Al Satwa, Dubai (24/7 Poster Demo)</title>
+  <meta name="description" content="Unofficial 24/7 poster demo concept for Satwa Falcon Cafeteria at 79 308th Road, Al Satwa, Dubai. Open 24 hours daily since 2010. Landline only (+971 4 321 3126).">
+  <meta property="og:title" content="Satwa Falcon Cafeteria — Open 24/7 · Al Satwa, Dubai">
+  <meta property="og:description" content="24-hour neighborhood cafeteria in Al Satwa since 2010. 4.1/5 (1,628 reviews). Call landline +971 4 321 3126.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="../assets/images/restaurant-hero.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/themes.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <link rel="stylesheet" href="../assets/css/restaurant.css">
 </head>
-<!--
-  ONE-SENTENCE BRIEF:
-  For Al Satwa residents and late-night passersby searching Google on mobile for a 24-hour cafeteria,
-  confirm 24/7 open status and 308th Road location immediately so they feel effortless familiarity
-  and tap Call Cafeteria (+971 4 321 3126) within 10 seconds.
-  REFERENCE ANCHOR: Toast / modern restaurant one-pagers with sticky call bar.
-  NOTE: WhatsApp CTA strictly omitted — only landline +971 4 321 3126 is publicly verified for 79 308th Road.
--->
-<body class="theme-restaurant" data-page="restaurant">
+<body data-page="restaurant">
 
-  <!-- 1. Sticky Top Bar -->
-  <header class="topbar" role="banner">
-    <div class="container topbar-inner">
-      <a class="topbar-brand" href="#hero" data-i18n="rest.shortName">Satwa Falcon</a>
-      <nav class="topbar-actions" aria-label="Primary actions">
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Floating Warm-Glass Pill Topbar -->
+  <header class="floating-nav" role="banner">
+    <div class="warm-glass rest-pill glass-interactive">
+      <a class="rest-brand" href="#hero">
+        <span class="beacon-badge"><span class="beacon-dot" aria-hidden="true"></span><span dir="ltr">24H</span></span>
+        <span data-i18n="rest.shortName">Satwa Falcon</span>
+      </a>
+      <nav class="nav-actions" aria-label="Quick actions">
         <button type="button" class="btn-lang" id="lang-toggle" aria-label="Switch language to Arabic" aria-pressed="false">
           <span class="lang-label">العربية</span>
         </button>
-        <a class="btn btn-primary btn-sm" href="tel:+97143213126" aria-label="Call Satwa Falcon Cafeteria">
+        <a class="btn-rest btn-saffron" href="tel:+97143213126">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span data-i18n="cta.callShort">Call</span>
+          <span data-i18n="cta.call">Call</span>
         </a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- 2. Hero -->
-    <section id="hero" class="hero" aria-labelledby="hero-title">
-      <img class="hero-media" src="../assets/images/restaurant-hero.jpg" width="1440" height="960" alt="Illustrative stock photograph of spiced milk tea garnished with cinnamon and star anise" fetchpriority="high" decoding="async">
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <p class="eyebrow hero-eyebrow" data-i18n="rest.eyebrow">24-Hour Cafeteria · Al Satwa, Dubai</p>
-        <h1 id="hero-title" class="hero-title">Satwa Falcon Cafeteria</h1>
-        <p class="hero-lead" data-i18n="rest.heroLead">79 308th Road, near Al Bada'a Street and Satwa Park — Al Satwa, Dubai.</p>
-        <div class="hero-chips" aria-label="Verified rating and hours summary">
-          <span class="chip">
-            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
-            <span><strong dir="ltr">4.1 / 5</strong> (<span data-i18n="rest.reviewsChip">1,628 reviews</span>)</span>
-          </span>
-          <span class="chip">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span data-i18n="rest.hoursChip">Open 24 Hours · Every Day</span>
-          </span>
-        </div>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="tel:+97143213126">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span data-i18n="cta.callCafeteria">Call Cafeteria</span>
-          </a>
-          <a class="btn btn-secondary-light" href="https://www.google.com/maps/search/?api=1&amp;query=Satwa+Falcon+Cafeteria+79+308th+Road+Al+Satwa+Dubai" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-            <span data-i18n="cta.directions">Directions</span>
-          </a>
-        </div>
-        <p class="hero-photo-note" data-i18n="common.heroIllustrative">Illustrative stock photo via Pexels — not actual business premises.</p>
+    <!-- SCENE 1: Full-Bleed 24/7 Poster Hero (LANDLINE ONLY — ZERO WhatsApp) -->
+    <section id="hero" class="rest-hero" data-scroll-stage aria-labelledby="rest-title">
+      <div class="rest-hero-bg">
+        <img src="../assets/images/restaurant-hero.jpg" width="1440" height="960" fetchpriority="high" decoding="async" alt="Illustrative Pexels stock photo of a warm glass of spiced chai on a wooden table">
       </div>
-    </section>
+      <div class="rest-hero-scrim" aria-hidden="true"></div>
 
-    <!-- 3. Verified Facts Strip -->
-    <section id="facts" class="facts" aria-labelledby="facts-heading">
-      <div class="container">
-        <h2 id="facts-heading" class="sr-only" data-i18n="common.factsHeading">Verified Business Facts</h2>
-        <dl class="facts-grid">
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.ratingLabel">Public Rating</dt>
-            <dd class="fact-value">
-              <span class="big-num" dir="ltr">4.1</span>
-              <span class="fact-sub" data-i18n="rest.ratingSub">Out of 5 · 1,628 public reviews</span>
-            </dd>
+      <div class="rest-hero-inner">
+        <div>
+          <div class="poster-badges">
+            <span class="poster-chip poster-chip--solid" data-i18n="rest.sinceChip">Since 2010 · Al Satwa</span>
+            <span class="poster-chip"><strong dir="ltr">4.1 / 5</strong> · <span data-i18n="rest.reviewsShort">1,628 reviews</span></span>
           </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.hoursLabel">Hours</dt>
-            <dd class="fact-value">
-              <span class="big-num" dir="ltr">24/7</span>
-              <span class="fact-sub" data-i18n="rest.hoursSub">Open daily · Opened in 2010</span>
-            </dd>
-          </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="rest.phoneLabel">Landline Phone</dt>
-            <dd class="fact-value">
-              <a class="fact-link" href="tel:+97143213126" dir="ltr">+971 4 321 3126</a>
-              <span class="fact-sub" data-i18n="rest.whatsappOmittedShort">Call only · WhatsApp omitted</span>
-            </dd>
-          </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.addressLabel">Location</dt>
-            <dd class="fact-value">
-              <span class="fact-strong" data-i18n="rest.addrShort">79 308th Road, Al Satwa</span>
-              <span class="fact-sub" data-i18n="rest.addrSub">Near Al Bada'a St &amp; Satwa Park</span>
-            </dd>
-          </div>
-        </dl>
-      </div>
-    </section>
+          <h1 id="rest-title" class="rest-title" style="margin-top:14px">
+            <span data-i18n="rest.titleLine1">Satwa Falcon</span><br>
+            <span class="saffron" data-i18n="rest.titleLine2">Cafeteria</span>
+          </h1>
+        </div>
 
-    <!-- 4. About / What to Expect -->
-    <section id="about" class="about" aria-labelledby="about-heading">
-      <div class="container about-grid">
-        <div class="about-header">
-          <p class="eyebrow" data-i18n="common.aboutEyebrow">What to Expect</p>
-          <h2 id="about-heading" class="section-title" data-i18n="rest.aboutTitle">Serving Al Satwa around the clock since 2010.</h2>
-        </div>
-        <div class="about-body">
-          <p data-i18n="rest.aboutP1">First opened in Dubai in 2010 according to the HUNTR Dubai karak guide, Satwa Falcon Cafeteria operates 24 hours a day on 308th Road near Al Bada'a Street and Satwa Park.</p>
-          <p data-i18n="rest.aboutP2">As a casual neighbourhood cafeteria, it serves everyday hot tea, fresh beverages, and quick made-to-order cafeteria fare for early mornings, midday stops, and late-night visits.</p>
-          <div class="about-note" role="note">
-            <p class="eyebrow" data-i18n="common.beforeVisit">Before You Visit</p>
-            <p data-i18n="rest.aboutNote">Menu items, pricing, and delivery availability are intentionally omitted here because no official standalone website publishes verified current rates. A WhatsApp button is also omitted because only the Dubai landline (+971 4 321 3126) is publicly verified for the 79 308th Road listing.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Photo Gallery (Illustrative Stock, Disclosed) -->
-    <section id="gallery" class="gallery" aria-labelledby="gallery-heading">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-i18n="common.galleryEyebrow">Cafeteria Mood</p>
-            <h2 id="gallery-heading" class="section-title" data-i18n="rest.galleryTitle">Illustrative Tea &amp; Cafeteria Photography</h2>
-          </div>
-          <p class="gallery-disclosure" data-i18n="common.galleryDisclosure">Illustrative stock photography (Pexels License) — not photographs of actual business premises.</p>
-        </div>
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <img src="../assets/images/restaurant-g1.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of a glass of spiced chai on a street-side cafe table">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/street-side-chai-in-bengaluru-s-urban-cafe-37174216/" target="_blank" rel="noopener noreferrer">Pexels #37174216</a></figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <img src="../assets/images/restaurant-g2.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of warm chai served in clay cups on a tray">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/traditional-clay-cup-masala-chai-street-vendor-36662612/" target="_blank" rel="noopener noreferrer">Pexels #36662612</a></figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <img src="../assets/images/restaurant-g3.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of a steaming glass of milk tea on a wooden counter">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/steaming-glass-of-indian-masala-chai-on-table-36326292/" target="_blank" rel="noopener noreferrer">Pexels #36326292</a></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Visit Section -->
-    <section id="visit" class="visit" aria-labelledby="visit-heading">
-      <div class="container visit-grid">
-        <div class="visit-details">
-          <p class="eyebrow" data-i18n="common.visitEyebrow">Plan Your Visit</p>
-          <h2 id="visit-heading" class="section-title" data-i18n="common.visitTitle">Hours, Address &amp; Direct Contact</h2>
-          <dl class="visit-list">
-            <div>
-              <dt class="eyebrow" data-i18n="common.addressLabel">Address</dt>
-              <dd data-i18n="rest.fullAddress">79 308th Road, near Al Bada'a Street and Satwa Park, Al Satwa, Dubai, UAE</dd>
-            </div>
-            <div>
-              <dt class="eyebrow" data-i18n="rest.phoneLabel">Landline Phone</dt>
-              <dd><a class="visit-phone" href="tel:+97143213126" dir="ltr">+971 4 321 3126</a></dd>
-            </div>
-            <div>
-              <dt class="eyebrow" data-i18n="rest.whatsappStatusLabel">WhatsApp Status</dt>
-              <dd data-i18n="rest.whatsappNote">Omitted — no mobile or WhatsApp number is publicly verified for this 79 308th Road listing.</dd>
-            </div>
-          </dl>
-          <div class="visit-ctas">
-            <a class="btn btn-primary" href="tel:+97143213126">
+        <div class="warm-glass rest-hero-dock glass-interactive">
+          <p class="rest-hero-addr" data-i18n="rest.heroAddr">79 308th Road (near Al Bada'a Street &amp; Satwa Park), Al Satwa, Dubai — Open 24 hours daily.</p>
+          <div class="rest-cta-pair">
+            <a class="btn-rest btn-saffron" href="tel:+97143213126">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <span data-i18n="cta.callCafeteria">Call Cafeteria</span>
+              <span data-i18n="rest.callNow">Call +971 4 321 3126</span>
             </a>
-            <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Satwa+Falcon+Cafeteria+79+308th+Road+Al+Satwa+Dubai" target="_blank" rel="noopener noreferrer">
+            <a class="btn-rest btn-warm-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Satwa+Falcon+Cafeteria+79+308th+Road+Al+Satwa+Dubai" target="_blank" rel="noopener noreferrer">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-              <span data-i18n="cta.openMaps">Open in Google Maps</span>
+              <span data-i18n="cta.directions">Directions</span>
             </a>
           </div>
+          <p class="rest-landline-tag" data-i18n="rest.landlineOnlyShort">Direct landline only — no WhatsApp number verified for 79 308th Road.</p>
+          <p class="rest-credit" data-i18n="common.heroIllustrative">Illustrative stock photo via Pexels — not actual business premises.</p>
         </div>
-        <div class="visit-hours">
-          <h3 class="eyebrow" data-i18n="common.weeklyHours">Verified Weekly Hours</h3>
-          <table class="hours-table">
-            <caption class="sr-only">Opening hours for Satwa Falcon Cafeteria</caption>
-            <tbody>
-              <tr><th scope="row" data-i18n="day.mon">Monday</th><td data-i18n="common.open24">Open 24 Hours</td></tr>
-              <tr><th scope="row" data-i18n="day.tue">Tuesday</th><td data-i18n="common.open24">Open 24 Hours</td></tr>
-              <tr><th scope="row" data-i18n="day.wed">Wednesday</th><td data-i18n="common.open24">Open 24 Hours</td></tr>
-              <tr><th scope="row" data-i18n="day.thu">Thursday</th><td data-i18n="common.open24">Open 24 Hours</td></tr>
-              <tr><th scope="row" data-i18n="day.fri">Friday</th><td data-i18n="common.open24">Open 24 Hours</td></tr>
-              <tr><th scope="row" data-i18n="day.sat">Saturday</th><td data-i18n="common.open24">Open 24 Hours</td></tr>
-              <tr><th scope="row" data-i18n="day.sun">Sunday</th><td data-i18n="common.open24">Open 24 Hours</td></tr>
-            </tbody>
-          </table>
-          <p class="hours-disclaimer" data-i18n="common.hoursNote">Hours reflect public directory listings and may change on public holidays. Call ahead to confirm.</p>
+      </div>
+    </section>
+
+    <!-- Tilted Saffron Kinetic Ticker -->
+    <div class="ticker-band" aria-hidden="true">
+      <div class="marquee-wrap">
+        <div class="marquee-track">
+          <span data-i18n="rest.marquee">Open 24 Hours · Al Satwa · Since 2010 · 1,628 Reviews · 79 308th Road · Call Landline Only</span>
+          <span>●</span>
+          <span data-i18n="rest.marquee">Open 24 Hours · Al Satwa · Since 2010 · 1,628 Reviews · 79 308th Road · Call Landline Only</span>
+          <span>●</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENE 2: Apple-Style Sticky Stacking 3-Card Photo Deck -->
+    <section id="story" class="deck-section" aria-labelledby="deck-title">
+      <div class="deck-head reveal">
+        <p class="deck-eyebrow" data-i18n="rest.deckEyebrow">Scroll Through the Story</p>
+        <h2 id="deck-title" data-i18n="rest.deckTitle">Always lit in Al Satwa.</h2>
+      </div>
+
+      <div class="deck-stack">
+        <article class="stack-card" data-stack-card>
+          <div class="stack-media">
+            <img src="../assets/images/restaurant-g1.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative Pexels stock photo of chai served at a street-side cafe">
+            <span class="stack-num" dir="ltr">01 / 03</span>
+          </div>
+          <div class="stack-body">
+            <h3 data-i18n="rest.card1Title">Since 2010</h3>
+            <p data-i18n="rest.card1Copy">Per the HUNTR guide to Dubai karak spots, Satwa Falcon Cafeteria first opened in Dubai in 2010 — growing into a widely reviewed neighborhood stop with 1,628 public reviews (4.1 / 5).</p>
+            <p class="stack-caption"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/street-side-chai-in-bengaluru-s-urban-cafe-37174216/" target="_blank" rel="noopener noreferrer">Pexels #37174216</a></p>
+          </div>
+        </article>
+
+        <article class="stack-card" data-stack-card>
+          <div class="stack-media">
+            <img src="../assets/images/restaurant-g2.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative Pexels stock photo of spiced tea in a small clay cup">
+            <span class="stack-num" dir="ltr">02 / 03</span>
+          </div>
+          <div class="stack-body">
+            <h3 data-i18n="rest.card2Title">Open 24 Hours, Every Day</h3>
+            <p data-i18n="rest.card2Copy">Multiple public directories (2GIS, RestoSora, GulfEats) confirm round-the-clock daily hours at 79 308th Road, near Al Bada'a Street and Satwa Park.</p>
+            <p class="stack-caption"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/traditional-clay-cup-masala-chai-street-vendor-36662612/" target="_blank" rel="noopener noreferrer">Pexels #36662612</a></p>
+          </div>
+        </article>
+
+        <article class="stack-card" data-stack-card>
+          <div class="stack-media">
+            <img src="../assets/images/restaurant-g3.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative Pexels stock photo of a steaming glass of spiced chai">
+            <span class="stack-num" dir="ltr">03 / 03</span>
+          </div>
+          <div class="stack-body">
+            <h3 data-i18n="rest.card3Title">Call Direct — Landline Only</h3>
+            <p data-i18n="rest.card3Copy">No official standalone website exists for 79 308th Road, and third-party smart-menu subdomains show mismatched contact details. Use the verified landline below to call directly.</p>
+            <p class="stack-caption"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/steaming-glass-of-indian-masala-chai-on-table-36326292/" target="_blank" rel="noopener noreferrer">Pexels #36326292</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCENE 3: Daylight Warm Cream Finale -->
+    <section id="visit" class="cream-finale" aria-labelledby="visit-heading">
+      <div class="finale-inner">
+        <div class="giant-24 reveal">
+          <p class="cream-kicker" data-i18n="rest.finaleKicker">Verified Daily Schedule</p>
+          <h2 id="visit-heading" class="giant-num" dir="ltr">24/7</h2>
+          <p class="giant-sub" data-i18n="rest.finaleSub">Monday through Sunday · 79 308th Road, Al Satwa, Dubai</p>
+        </div>
+
+        <div class="cream-grid">
+          <article class="cream-card reveal">
+            <p class="cream-kicker" data-i18n="common.weeklyHours">Verified Weekly Hours</p>
+            <ul class="cream-hours">
+              <li><span data-i18n="day.mon">Monday</span><span data-i18n="common.open24">Open 24 hours</span></li>
+              <li><span data-i18n="day.tue">Tuesday</span><span data-i18n="common.open24">Open 24 hours</span></li>
+              <li><span data-i18n="day.wed">Wednesday</span><span data-i18n="common.open24">Open 24 hours</span></li>
+              <li><span data-i18n="day.thu">Thursday</span><span data-i18n="common.open24">Open 24 hours</span></li>
+              <li><span data-i18n="day.fri">Friday</span><span data-i18n="common.open24">Open 24 hours</span></li>
+              <li><span data-i18n="day.sat">Saturday</span><span data-i18n="common.open24">Open 24 hours</span></li>
+              <li><span data-i18n="day.sun">Sunday</span><span data-i18n="common.open24">Open 24 hours</span></li>
+            </ul>
+          </article>
+
+          <article class="cream-card reveal reveal-delay-1">
+            <p class="cream-kicker" data-i18n="rest.phoneLabel">Direct Landline</p>
+            <a class="cream-phone" href="tel:+97143213126" dir="ltr">+971 4 321 3126</a>
+            <p class="cream-text" data-i18n="rest.fullAddress">79 308th Road (near Al Bada'a Street &amp; Satwa Park), Al Satwa, Dubai, UAE</p>
+            <div class="cream-ctas">
+              <a class="btn-rest btn-emerald" href="tel:+97143213126" data-i18n="cta.callCafeteria">Call Cafeteria</a>
+              <a class="btn-rest btn-cream-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Satwa+Falcon+Cafeteria+79+308th+Road+Al+Satwa+Dubai" target="_blank" rel="noopener noreferrer" data-i18n="cta.openMaps">Open in Maps</a>
+            </div>
+          </article>
+
+          <article class="cream-card cream-card--notice cream-card--wide reveal reveal-delay-2">
+            <p class="cream-kicker" data-i18n="rest.transparencyKicker">WhatsApp &amp; Unverified Data Omitted</p>
+            <p class="cream-text" data-i18n="rest.transparencyCopy">No WhatsApp button appears on this page because only the Dubai landline (+971 4 321 3126) is publicly verified for 79 308th Road. Dish/menu items, AED prices, delivery availability/fees, seating count, and parking details are intentionally omitted until officially published. All 4 photographs are illustrative Pexels stock images, not actual premises.</p>
+            <p class="cream-text"><a href="../sources/#restaurant" data-i18n="common.sourcesLink">View Verified Sources &amp; Photo Credits →</a></p>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 7. Footer -->
-  <footer class="footer" role="contentinfo">
-    <div class="container footer-inner">
+  <footer class="rest-footer" role="contentinfo">
+    <div class="rest-footer-inner">
       <div>
-        <p class="footer-disclaimer" data-i18n="rest.disclaimer">Unofficial demo concept — not the official website of Satwa Falcon Cafeteria.</p>
-        <p class="footer-meta" data-i18n="common.footerMeta">Built solely from publicly verified listings with illustrative Pexels stock photography. No prices, testimonials, staff names, or unverified services are shown.</p>
+        <strong data-i18n="rest.disclaimer">Unofficial demo concept — not the official website of Satwa Falcon Cafeteria.</strong>
+        <span data-i18n="common.footerSub">Built strictly from verified public sources with disclosed illustrative photography.</span>
       </div>
-      <nav class="footer-links" aria-label="Demo navigation">
-        <a href="../sources/#restaurant" data-i18n="common.sourcesLink">Verified Sources</a>
-        <a href="../" data-i18n="common.allDemos">All 3 Demos</a>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../sources/#restaurant" data-i18n="common.sourcesShort">Sources</a>
+        <a href="../" data-i18n="common.allDemos">All 3 Worlds</a>
       </nav>
     </div>
   </footer>
 
-  <!-- Mobile-only sticky bottom CTA bar (Call + Directions only; WhatsApp omitted) -->
-  <nav class="mobile-cta-bar mobile-cta-bar--two" aria-label="Quick contact actions">
-    <a class="mobile-cta mobile-cta-primary" href="tel:+97143213126">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      <span data-i18n="cta.callShort">Call</span>
-    </a>
-    <a class="mobile-cta" href="https://www.google.com/maps/search/?api=1&amp;query=Satwa+Falcon+Cafeteria+79+308th+Road+Al+Satwa+Dubai" target="_blank" rel="noopener noreferrer">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-      <span data-i18n="cta.directions">Directions</span>
-    </a>
+  <!-- Floating 2-Action Mobile Dock (ZERO WhatsApp links) -->
+  <nav class="mobile-dock" aria-label="Quick contact actions">
+    <div class="warm-glass dock-inner">
+      <a class="dock-btn dock-btn--primary" href="tel:+97143213126">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span data-i18n="cta.callCafeteria">Call Cafeteria</span>
+      </a>
+      <a class="dock-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Satwa+Falcon+Cafeteria+79+308th+Road+Al+Satwa+Dubai" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        <span data-i18n="cta.directions">Directions</span>
+      </a>
+    </div>
   </nav>
 
+  <script src="../assets/js/motion.js" defer></script>
   <script src="../assets/js/i18n.js" defer></script>
 </body>
 </html>

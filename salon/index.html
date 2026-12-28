@@ -3,247 +3,246 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Styles Plant Gents Salon — Al Karama, Dubai (Unofficial Demo Concept)</title>
-  <meta name="description" content="Unofficial demo concept for Styles Plant Gents Salon at Al Attar Shopping Mall, Kuwait Street, Al Karama, Dubai. Verified public hours, phone, rating, and directions.">
+  <title>Styles Plant Gents Salon — Al Karama, Dubai (Liquid Glass Demo)</title>
+  <meta name="description" content="Unofficial Liquid Glass demo concept for Styles Plant Gents Salon at Al Attar Shopping Mall, Kuwait Street, Al Karama, Dubai. Verified public hours, phone, WhatsApp, rating, and directions.">
   <meta property="og:title" content="Styles Plant Gents Salon — Al Karama, Dubai">
-  <meta property="og:description" content="Gents salon in Al Attar Shopping Mall, Al Karama, Dubai. Open daily. Call +971 50 503 6369.">
+  <meta property="og:description" content="Gents salon in Al Attar Shopping Mall, Al Karama, Dubai. 4.7/5 (85 reviews). Open daily. Call +971 50 503 6369.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="../assets/images/salon-hero.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/themes.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400;1,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/core.css">
+  <link rel="stylesheet" href="../assets/css/salon.css">
 </head>
-<!--
-  ONE-SENTENCE BRIEF:
-  For nearby Al Karama residents and office workers searching Google on mobile for a men's salon,
-  deliver instant clarity on Al Attar Mall location, hours, and 4.7/5 rating so they feel calm
-  confidence and tap Call Now (+971 50 503 6369) within 10 seconds.
-  REFERENCE ANCHOR: Aesop.com editorial restraint.
--->
-<body class="theme-salon" data-page="salon">
+<body data-page="salon">
 
-  <!-- 1. Sticky Top Bar -->
-  <header class="topbar" role="banner">
-    <div class="container topbar-inner">
-      <a class="topbar-brand" href="#hero" data-i18n="salon.shortName">Styles Plant</a>
-      <nav class="topbar-actions" aria-label="Primary actions">
+  <!-- Chromium-only optical lens refraction SVG filter (never unguarded in Safari) -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none">
+    <filter id="salon-liquid-lens" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.014" numOctaves="2" seed="7" result="noise"/>
+      <feGaussianBlur in="noise" stdDeviation="1.4" result="soft"/>
+      <feDisplacementMap in="SourceGraphic" in2="soft" scale="18" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="aurora-field" aria-hidden="true">
+    <div class="aurora-orb aurora-orb--a"></div>
+    <div class="aurora-orb aurora-orb--b"></div>
+  </div>
+
+  <!-- Floating Dynamic Island Liquid Glass Navigation -->
+  <header class="floating-nav" role="banner">
+    <div class="lg-pane lg-pill glass-interactive">
+      <a class="nav-brand" href="#hero">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span data-i18n="salon.shortName">Styles Plant</span>
+      </a>
+      <nav class="nav-actions" aria-label="Quick actions">
         <button type="button" class="btn-lang" id="lang-toggle" aria-label="Switch language to Arabic" aria-pressed="false">
           <span class="lang-label">العربية</span>
         </button>
-        <a class="btn btn-primary btn-sm" href="tel:+971505036369" aria-label="Call Styles Plant Gents Salon">
+        <a class="btn-cta btn-gold" href="tel:+971505036369">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span data-i18n="cta.callShort">Call</span>
+          <span data-i18n="cta.call">Call</span>
         </a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- 2. Hero -->
-    <section id="hero" class="hero" aria-labelledby="hero-title">
-      <img class="hero-media" src="../assets/images/salon-hero.jpg" width="1440" height="960" alt="Illustrative stock photograph of a barber giving a haircut using clippers and comb" fetchpriority="high" decoding="async">
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <p class="eyebrow hero-eyebrow" data-i18n="salon.eyebrow">Gents Salon · Al Karama, Dubai</p>
-        <h1 id="hero-title" class="hero-title">Styles Plant Gents Salon</h1>
-        <p class="hero-lead" data-i18n="salon.heroLead">Flat #226, Al Attar Shopping Mall, Kuwait Street — near Karama Center.</p>
-        <div class="hero-chips" aria-label="Verified rating and hours summary">
-          <span class="chip">
-            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
-            <span><strong dir="ltr">4.7 / 5</strong> (<span data-i18n="salon.reviewsChip">85 reviews</span>)</span>
-          </span>
-          <span class="chip">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span data-i18n="salon.hoursChip">Open daily · 10 AM – 11 PM (Fri from 3 PM)</span>
-          </span>
-        </div>
-        <div class="hero-ctas hero-ctas--three">
-          <a class="btn btn-primary" href="tel:+971505036369">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span data-i18n="cta.callNow">Call Now</span>
-          </a>
-          <a class="btn btn-secondary-light" href="https://wa.me/971505036369" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            <span data-i18n="cta.whatsapp">WhatsApp</span>
-          </a>
-          <a class="btn btn-secondary-light" href="https://www.google.com/maps/search/?api=1&amp;query=Styles+Plant+Gents+Salon+Al+Attar+Shopping+Mall+Al+Karama+Dubai" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-            <span data-i18n="cta.directions">Directions</span>
-          </a>
-        </div>
-        <p class="hero-photo-note" data-i18n="common.heroIllustrative">Illustrative stock photo via Pexels — not actual business premises.</p>
+    <!-- SCENE 1: Full-Bleed Parallax Hero + Liquid Glass Lens -->
+    <section id="hero" class="salon-hero" data-scroll-stage aria-labelledby="salon-title">
+      <div class="hero-bg">
+        <img src="../assets/images/salon-hero.jpg" width="1440" height="960" fetchpriority="high" decoding="async" alt="Illustrative Pexels stock photo of a barber giving a precision haircut">
       </div>
-    </section>
+      <div class="hero-vignette" aria-hidden="true"></div>
 
-    <!-- 3. Verified Facts Strip -->
-    <section id="facts" class="facts" aria-labelledby="facts-heading">
-      <div class="container">
-        <h2 id="facts-heading" class="sr-only" data-i18n="common.factsHeading">Verified Business Facts</h2>
-        <dl class="facts-grid">
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.ratingLabel">Public Rating</dt>
-            <dd class="fact-value">
-              <span class="big-num" dir="ltr">4.7</span>
-              <span class="fact-sub" data-i18n="salon.ratingSub">Out of 5 · 85 public reviews</span>
-            </dd>
-          </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.hoursLabel">Hours</dt>
-            <dd class="fact-value">
-              <span class="big-num" data-i18n="salon.hoursNum">7 Days</span>
-              <span class="fact-sub" data-i18n="salon.hoursSub">10 AM–11 PM · Fri 3 PM–12 AM</span>
-            </dd>
-          </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.phoneLabel">Phone &amp; WhatsApp</dt>
-            <dd class="fact-value">
-              <a class="fact-link" href="tel:+971505036369" dir="ltr">+971 50 503 6369</a>
-              <span class="fact-sub" data-i18n="common.mobileVerified">Verified UAE mobile listing</span>
-            </dd>
-          </div>
-          <div class="fact-item">
-            <dt class="eyebrow" data-i18n="common.addressLabel">Location</dt>
-            <dd class="fact-value">
-              <span class="fact-strong" data-i18n="salon.addrShort">Al Attar Shopping Mall, Al Karama</span>
-              <span class="fact-sub" data-i18n="salon.addrSub">Flat #226 · Kuwait Street, Dubai</span>
-            </dd>
-          </div>
-        </dl>
-      </div>
-    </section>
+      <div class="hero-inner">
+        <div class="hero-copy-col">
+          <p class="hero-kicker" data-i18n="salon.eyebrow">Gents Salon · Al Karama, Dubai</p>
+          <h1 id="salon-title" class="hero-title">
+            <span data-i18n="salon.titleLine1">Styles Plant</span><br>
+            <em data-i18n="salon.titleLine2">Gents Salon</em>
+          </h1>
+        </div>
 
-    <!-- 4. About / What to Expect -->
-    <section id="about" class="about" aria-labelledby="about-heading">
-      <div class="container about-grid">
-        <div class="about-header">
-          <p class="eyebrow" data-i18n="common.aboutEyebrow">What to Expect</p>
-          <h2 id="about-heading" class="section-title" data-i18n="salon.aboutTitle">A neighbourhood gents salon inside Al Attar Shopping Mall.</h2>
-        </div>
-        <div class="about-body">
-          <p data-i18n="salon.aboutP1">Styles Plant Gents Salon operates on Kuwait Street in Al Karama, Bur Dubai, near Karama Center. Public 2GIS mapping places the mall within roughly 350 metres of Karama Park and 600 metres of TAS'HEEL.</p>
-          <p data-i18n="salon.aboutP2">As a listed men's salon and barbershop, public directories confirm operating hours across all seven days, including late evening hours until 11:00 PM most days and midnight on Fridays.</p>
-          <div class="about-note" role="note">
-            <p class="eyebrow" data-i18n="common.beforeVisit">Before You Visit</p>
-            <p data-i18n="salon.aboutNote">No official service menu, price list, or booking portal is published online. Please call or message the verified mobile number directly to confirm current grooming services, pricing, and walk-in availability.</p>
+        <div class="lg-pane hero-lens glass-interactive">
+          <div class="hero-meta-row">
+            <span class="meta-pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              <strong dir="ltr">4.7 / 5</strong> · <span data-i18n="salon.reviewsShort">85 reviews</span>
+            </span>
+            <span class="meta-pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span data-i18n="salon.hoursPill">10 AM–11 PM · Fri 3 PM–12 AM</span>
+            </span>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Photo Gallery (Illustrative Stock, Disclosed) -->
-    <section id="gallery" class="gallery" aria-labelledby="gallery-heading">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-i18n="common.galleryEyebrow">Atmosphere</p>
-            <h2 id="gallery-heading" class="section-title" data-i18n="common.galleryTitle">Illustrative Grooming Photography</h2>
-          </div>
-          <p class="gallery-disclosure" data-i18n="common.galleryDisclosure">Illustrative stock photography (Pexels License) — not photographs of actual business premises.</p>
-        </div>
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <img src="../assets/images/salon-g1.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of a barber trimming a client's hair with scissors in a bright salon">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/a-man-having-a-haircut-in-a-barber-shop-9992818/" target="_blank" rel="noopener noreferrer">Pexels #9992818</a></figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <img src="../assets/images/salon-g2.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of a barber styling hair with a brush and comb">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/man-brushing-hair-2040189/" target="_blank" rel="noopener noreferrer">Pexels #2040189</a></figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <img src="../assets/images/salon-g3.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative stock photo of beard grooming in a traditional barber chair">
-            <figcaption><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/a-barber-grooming-a-man-s-beard-2881253/" target="_blank" rel="noopener noreferrer">Pexels #2881253</a></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Visit Section -->
-    <section id="visit" class="visit" aria-labelledby="visit-heading">
-      <div class="container visit-grid">
-        <div class="visit-details">
-          <p class="eyebrow" data-i18n="common.visitEyebrow">Plan Your Visit</p>
-          <h2 id="visit-heading" class="section-title" data-i18n="common.visitTitle">Hours, Address &amp; Direct Contact</h2>
-          <dl class="visit-list">
-            <div>
-              <dt class="eyebrow" data-i18n="common.addressLabel">Address</dt>
-              <dd data-i18n="salon.fullAddress">Flat #226, Al Attar Shopping Mall, Near Karama Center, Kuwait Street, Al Karama, Dubai, UAE</dd>
-            </div>
-            <div>
-              <dt class="eyebrow" data-i18n="common.landmarksLabel">Nearby Landmarks (2GIS)</dt>
-              <dd data-i18n="salon.landmarks">Karama Park (~350 m) · TAS'HEEL (~600 m)</dd>
-            </div>
-            <div>
-              <dt class="eyebrow" data-i18n="common.phoneLabel">Phone &amp; WhatsApp</dt>
-              <dd><a class="visit-phone" href="tel:+971505036369" dir="ltr">+971 50 503 6369</a></dd>
-            </div>
-          </dl>
-          <div class="visit-ctas visit-ctas--three">
-            <a class="btn btn-primary" href="tel:+971505036369">
+          <p class="hero-address" data-i18n="salon.heroAddress">Flat #226, Al Attar Shopping Mall, Kuwait Street — near Karama Center, Al Karama, Dubai.</p>
+          <div class="hero-cta-grid">
+            <a class="btn-cta btn-gold" href="tel:+971505036369">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <span data-i18n="cta.callNow">Call Now</span>
+              <span data-i18n="salon.callNow">Call +971 50 503 6369</span>
             </a>
-            <a class="btn btn-secondary" href="https://wa.me/971505036369" target="_blank" rel="noopener noreferrer">
+            <a class="btn-cta btn-glass" href="https://wa.me/971505036369" target="_blank" rel="noopener noreferrer">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
               <span data-i18n="cta.whatsapp">WhatsApp</span>
             </a>
-            <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Styles+Plant+Gents+Salon+Al+Attar+Shopping+Mall+Al+Karama+Dubai" target="_blank" rel="noopener noreferrer">
+            <a class="btn-cta btn-glass" href="https://www.google.com/maps/search/?api=1&amp;query=Styles+Plant+Gents+Salon+Al+Attar+Shopping+Mall+Al+Karama+Dubai" target="_blank" rel="noopener noreferrer">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-              <span data-i18n="cta.openMaps">Open in Google Maps</span>
+              <span data-i18n="cta.directions">Directions</span>
             </a>
           </div>
+          <p class="hero-credit" data-i18n="common.heroIllustrative">Illustrative stock photo via Pexels — not actual business premises.</p>
         </div>
-        <div class="visit-hours">
-          <h3 class="eyebrow" data-i18n="common.weeklyHours">Verified Weekly Hours</h3>
-          <table class="hours-table">
-            <caption class="sr-only">Opening hours for Styles Plant Gents Salon</caption>
-            <tbody>
-              <tr><th scope="row" data-i18n="day.mon">Monday</th><td dir="ltr">10:00 AM – 11:00 PM</td></tr>
-              <tr><th scope="row" data-i18n="day.tue">Tuesday</th><td dir="ltr">10:00 AM – 11:00 PM</td></tr>
-              <tr><th scope="row" data-i18n="day.wed">Wednesday</th><td dir="ltr">10:00 AM – 11:00 PM</td></tr>
-              <tr><th scope="row" data-i18n="day.thu">Thursday</th><td dir="ltr">10:00 AM – 11:00 PM</td></tr>
-              <tr class="hours-highlight"><th scope="row" data-i18n="day.fri">Friday</th><td dir="ltr">3:00 PM – 12:00 AM</td></tr>
-              <tr><th scope="row" data-i18n="day.sat">Saturday</th><td dir="ltr">10:00 AM – 11:00 PM</td></tr>
-              <tr><th scope="row" data-i18n="day.sun">Sunday</th><td dir="ltr">10:00 AM – 11:00 PM</td></tr>
-            </tbody>
-          </table>
-          <p class="hours-disclaimer" data-i18n="common.hoursNote">Hours reflect public directory listings and may change on public holidays. Call ahead to confirm.</p>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span data-i18n="salon.marquee">Al Karama, Dubai · Al Attar Shopping Mall · Kuwait Street · 4.7 / 5 (85 Reviews) · Open 7 Days · Late Hours Daily</span>
+        <span class="marquee-sep">✦</span>
+        <span data-i18n="salon.marquee">Al Karama, Dubai · Al Attar Shopping Mall · Kuwait Street · 4.7 / 5 (85 Reviews) · Open 7 Days · Late Hours Daily</span>
+        <span class="marquee-sep">✦</span>
+      </div>
+    </div>
+
+    <!-- SCENE 2: Apple-Style Pinned 3-Chapter Crossfade Stage -->
+    <section id="atelier" class="atelier-stage" data-pinned-chapters="3" data-active-step="0" aria-label="Salon highlights">
+      <div class="atelier-sticky">
+        <div class="stage-photos">
+          <img class="stage-photo" data-step="0" src="../assets/images/salon-g1.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative Pexels photo of a barber trimming a client's hair">
+          <img class="stage-photo" data-step="1" src="../assets/images/salon-g2.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative Pexels photo of hair styling with comb and brush">
+          <img class="stage-photo" data-step="2" src="../assets/images/salon-g3.jpg" width="960" height="720" loading="lazy" decoding="async" alt="Illustrative Pexels photo of beard grooming in a barber chair">
         </div>
+        <div class="stage-scrim" aria-hidden="true"></div>
+
+        <div class="stage-top-meta">
+          <span class="stage-tag" data-i18n="salon.stageTag">Verified Lookbook</span>
+          <div class="stage-rail" aria-hidden="true">
+            <span class="rail-dot" data-step="0"></span>
+            <span class="rail-dot" data-step="1"></span>
+            <span class="rail-dot" data-step="2"></span>
+          </div>
+        </div>
+
+        <div class="lg-pane stage-dock glass-interactive">
+          <article class="stage-chapter" data-step="0">
+            <p class="chapter-num" data-i18n="salon.ch1Num">01 · Location</p>
+            <h2 class="chapter-title" data-i18n="salon.ch1Title">Inside Al Attar Shopping Mall on Kuwait Street.</h2>
+            <p class="chapter-copy" data-i18n="salon.ch1Copy">Find Flat #226 near Karama Center in Al Karama, Bur Dubai. Public 2GIS mapping places the mall ~350 m from Karama Park and ~600 m from TAS'HEEL.</p>
+            <p class="chapter-caption"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/a-man-having-a-haircut-in-a-barber-shop-9992818/" target="_blank" rel="noopener noreferrer">Pexels #9992818</a></p>
+          </article>
+
+          <article class="stage-chapter" data-step="1">
+            <p class="chapter-num" data-i18n="salon.ch2Num">02 · Late Hours</p>
+            <h2 class="chapter-title" data-i18n="salon.ch2Title">Open seven days a week until late evening.</h2>
+            <p class="chapter-copy" data-i18n="salon.ch2Copy">Public directories confirm daily operation from 10:00 AM to 11:00 PM Saturday through Thursday, and 3:00 PM to 12:00 AM on Fridays.</p>
+            <p class="chapter-caption"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/man-brushing-hair-2040189/" target="_blank" rel="noopener noreferrer">Pexels #2040189</a></p>
+          </article>
+
+          <article class="stage-chapter" data-step="2">
+            <p class="chapter-num" data-i18n="salon.ch3Num">03 · Direct Contact</p>
+            <h2 class="chapter-title" data-i18n="salon.ch3Title">Call or WhatsApp before stepping in.</h2>
+            <p class="chapter-copy" data-i18n="salon.ch3Copy">No official service menu, price list, or booking portal is published online. Reach the verified mobile line directly to confirm current services, prices, and availability.</p>
+            <p class="chapter-caption"><span data-i18n="common.photoPrefix">Illustrative photo · Source:</span> <a href="https://www.pexels.com/photo/a-barber-grooming-a-man-s-beard-2881253/" target="_blank" rel="noopener noreferrer">Pexels #2881253</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 3: Concentric Liquid-Glass Bento Tray -->
+    <section id="visit" class="salon-bento-section" aria-labelledby="visit-heading">
+      <div class="bento-head reveal">
+        <p class="hero-kicker" data-i18n="salon.bentoEyebrow">Verified Details</p>
+        <h2 id="visit-heading"><span data-i18n="salon.bentoTitle1">Every fact.</span> <em data-i18n="salon.bentoTitle2">Zero guesswork.</em></h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="lg-pane bento-tile tile-rating glass-interactive reveal" data-tilt>
+          <p class="tile-eyebrow" data-i18n="common.ratingLabel">Public Rating</p>
+          <div>
+            <p class="tile-big" dir="ltr">4.7</p>
+            <p class="tile-sub" data-i18n="salon.ratingFull">Out of 5 across 85 public reviews</p>
+          </div>
+        </article>
+
+        <article class="lg-pane bento-tile tile-address glass-interactive reveal reveal-delay-1" data-tilt>
+          <p class="tile-eyebrow" data-i18n="common.addressLabel">Location</p>
+          <div class="tile-inner-card">
+            <p style="margin:0;font-weight:600;color:var(--ivory)" data-i18n="salon.addrMain">Flat #226, Al Attar Shopping Mall</p>
+            <p class="tile-sub" data-i18n="salon.addrDetail">Near Karama Center, Kuwait Street, Al Karama, Dubai, UAE</p>
+            <p class="tile-sub" style="margin-top:8px;color:var(--champagne)" data-i18n="salon.landmarks">Karama Park (~350 m) · TAS'HEEL (~600 m)</p>
+          </div>
+        </article>
+
+        <article class="lg-pane bento-tile tile-hours glass-interactive reveal reveal-delay-1">
+          <p class="tile-eyebrow" data-i18n="common.weeklyHours">Verified Weekly Hours</p>
+          <div class="tile-inner-card">
+            <ul class="hours-list">
+              <li><span data-i18n="day.mon">Monday</span><span dir="ltr">10:00 AM – 11:00 PM</span></li>
+              <li><span data-i18n="day.tue">Tuesday</span><span dir="ltr">10:00 AM – 11:00 PM</span></li>
+              <li><span data-i18n="day.wed">Wednesday</span><span dir="ltr">10:00 AM – 11:00 PM</span></li>
+              <li><span data-i18n="day.thu">Thursday</span><span dir="ltr">10:00 AM – 11:00 PM</span></li>
+              <li class="fri"><span data-i18n="day.fri">Friday</span><span dir="ltr">3:00 PM – 12:00 AM</span></li>
+              <li><span data-i18n="day.sat">Saturday</span><span dir="ltr">10:00 AM – 11:00 PM</span></li>
+              <li><span data-i18n="day.sun">Sunday</span><span dir="ltr">10:00 AM – 11:00 PM</span></li>
+            </ul>
+          </div>
+          <p class="bento-note" data-i18n="common.hoursNote">Hours reflect public directory listings and may change on holidays. Call ahead to confirm.</p>
+        </article>
+
+        <article class="lg-pane bento-tile tile-contact glass-interactive reveal reveal-delay-2" data-tilt>
+          <p class="tile-eyebrow" data-i18n="common.phoneLabel">Phone &amp; WhatsApp</p>
+          <a class="bento-phone" href="tel:+971505036369" dir="ltr">+971 50 503 6369</a>
+          <div class="bento-ctas">
+            <a class="btn-cta btn-gold" href="tel:+971505036369" data-i18n="cta.callNow">Call Now</a>
+            <a class="btn-cta btn-glass" href="https://wa.me/971505036369" target="_blank" rel="noopener noreferrer" data-i18n="cta.whatsapp">WhatsApp</a>
+            <a class="btn-cta btn-glass" href="https://www.google.com/maps/search/?api=1&amp;query=Styles+Plant+Gents+Salon+Al+Attar+Shopping+Mall+Al+Karama+Dubai" target="_blank" rel="noopener noreferrer" data-i18n="cta.directions">Directions</a>
+          </div>
+        </article>
+
+        <article class="lg-pane bento-tile tile-credits glass-interactive reveal reveal-delay-3">
+          <p class="tile-eyebrow" data-i18n="common.disclosureEyebrow">Honesty &amp; Media Disclosure</p>
+          <p class="bento-note" data-i18n="salon.omittedNote">Unverified details — including service menu, AED prices, barber names, founding year, parking, and testimonials — are omitted. All 4 images are illustrative Pexels stock photos, not actual business premises.</p>
+          <p class="bento-note"><a href="../sources/#salon" data-i18n="common.sourcesLink">View Verified Sources &amp; Photo Credits →</a></p>
+        </article>
       </div>
     </section>
   </main>
 
-  <!-- 7. Footer -->
-  <footer class="footer" role="contentinfo">
-    <div class="container footer-inner">
-      <div>
-        <p class="footer-disclaimer" data-i18n="salon.disclaimer">Unofficial demo concept — not the official website of Styles Plant Gents Salon.</p>
-        <p class="footer-meta" data-i18n="common.footerMeta">Built solely from publicly verified listings with illustrative Pexels stock photography. No prices, testimonials, staff names, or unverified services are shown.</p>
-      </div>
-      <nav class="footer-links" aria-label="Demo navigation">
-        <a href="../sources/#salon" data-i18n="common.sourcesLink">Verified Sources</a>
-        <a href="../" data-i18n="common.allDemos">All 3 Demos</a>
-      </nav>
+  <footer class="salon-footer" role="contentinfo">
+    <div>
+      <strong data-i18n="salon.disclaimer">Unofficial demo concept — not the official website of Styles Plant Gents Salon.</strong>
+      <span data-i18n="common.footerSub">Built strictly from verified public sources with disclosed illustrative photography.</span>
     </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="../sources/#salon" data-i18n="common.sourcesShort">Sources</a>
+      <a href="../" data-i18n="common.allDemos">All 3 Worlds</a>
+    </nav>
   </footer>
 
-  <!-- Mobile-only sticky bottom CTA bar -->
-  <nav class="mobile-cta-bar" aria-label="Quick contact actions">
-    <a class="mobile-cta mobile-cta-primary" href="tel:+971505036369">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      <span data-i18n="cta.callShort">Call</span>
-    </a>
-    <a class="mobile-cta" href="https://wa.me/971505036369" target="_blank" rel="noopener noreferrer">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-      <span data-i18n="cta.whatsapp">WhatsApp</span>
-    </a>
-    <a class="mobile-cta" href="https://www.google.com/maps/search/?api=1&amp;query=Styles+Plant+Gents+Salon+Al+Attar+Shopping+Mall+Al+Karama+Dubai" target="_blank" rel="noopener noreferrer">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-      <span data-i18n="cta.directions">Directions</span>
-    </a>
+  <!-- Floating Glass Mobile Dock -->
+  <nav class="mobile-dock" aria-label="Quick contact actions">
+    <div class="lg-pane dock-inner">
+      <a class="dock-btn dock-btn--primary" href="tel:+971505036369">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span data-i18n="cta.call">Call</span>
+      </a>
+      <a class="dock-btn" href="https://wa.me/971505036369" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span data-i18n="cta.whatsapp">WhatsApp</span>
+      </a>
+      <a class="dock-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Styles+Plant+Gents+Salon+Al+Attar+Shopping+Mall+Al+Karama+Dubai" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        <span data-i18n="cta.directions">Maps</span>
+      </a>
+    </div>
   </nav>
 
+  <script src="../assets/js/motion.js" defer></script>
   <script src="../assets/js/i18n.js" defer></script>
 </body>
 </html>

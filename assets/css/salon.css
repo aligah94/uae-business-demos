@@ -1,0 +1,952 @@
+/* ============================================================
+   WORLD 1: STYLES PLANT GENTS SALON
+   Concept: "Liquid Obsidian & Champagne Mirror"
+   Palette: Obsidian #0B0908 · Warm Ivory #F7F1E7 · Champagne #E3C388 / #B08D57
+   Type: Cormorant Garamond (editorial display) + Plus Jakarta Sans + IBM Plex Sans Arabic
+   Signature Tech: 4-Layer Apple Liquid Glass + Chromium @supports SVG refraction
+                   + 250vh Sticky Pinned Crossfade Lookbook + Kinetic Marquee
+                   + Asymmetric Concentric Liquid-Glass Bento
+   ============================================================ */
+
+:root {
+  --bg: #0B0908;
+  --bg-2: #14100D;
+  --ivory: #F7F1E7;
+  --muted: rgba(247, 241, 231, 0.72);
+  --champagne: #E3C388;
+  --brass: #B08D57;
+  --ink-dark: #120E0A;
+  --glass-bg: rgba(247, 241, 231, 0.085);
+  --glass-border: rgba(255, 244, 224, 0.22);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ar: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+  --r-outer: 26px;
+  --r-inner: 14px;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ivory);
+  scroll-snap-type: y proximity;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ivory);
+  line-height: 1.55;
+  padding-bottom: 92px;
+}
+
+html[dir="rtl"] body {
+  font-family: var(--font-ar);
+}
+
+/* ---- Liquid Glass Recipe (4-Layer Cross-Browser Core) ---- */
+.lg-pane {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(155deg, rgba(255, 246, 228, 0.14) 0%, rgba(255, 246, 228, 0.05) 100%);
+  -webkit-backdrop-filter: blur(12px) saturate(190%) brightness(1.06);
+  backdrop-filter: blur(12px) saturate(190%) brightness(1.06);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 18px 46px rgba(0, 0, 0, 0.42),
+    inset 0 1.5px 0 rgba(255, 248, 232, 0.58),
+    inset 0 -1px 0 rgba(255, 248, 232, 0.12),
+    inset 1px 0 0 rgba(255, 248, 232, 0.16);
+}
+
+.lg-pane::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(280px circle at var(--mx, 22%) var(--my, 12%), rgba(242, 214, 158, 0.22), transparent 55%),
+    linear-gradient(132deg, rgba(255, 250, 240, 0.22) 0%, rgba(255, 250, 240, 0.04) 30%, transparent 62%);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .lg-pane {
+    background: #1B1612 !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+/* Optional Chromium SVG refraction ONLY on small floating nav pill (guarded for Safari!) */
+@supports (backdrop-filter: url('#salon-liquid-lens')) {
+  .floating-nav .lg-pill {
+    backdrop-filter: blur(8px) saturate(185%) brightness(1.08) url('#salon-liquid-lens');
+  }
+}
+
+/* Subtle champagne ambient glow behind bento */
+.aurora-field {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.aurora-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.34;
+  animation: salonDrift 16s ease-in-out infinite alternate;
+}
+
+.aurora-orb--a {
+  width: 420px;
+  height: 420px;
+  top: -120px;
+  inset-inline-start: -100px;
+  background: radial-gradient(circle, #C8A165, transparent 70%);
+}
+
+.aurora-orb--b {
+  width: 360px;
+  height: 360px;
+  bottom: 10%;
+  inset-inline-end: -100px;
+  background: radial-gradient(circle, #6E5230, transparent 72%);
+  animation-delay: -6s;
+}
+
+@keyframes salonDrift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(28px, 34px, 0) scale(1.08); }
+}
+
+/* ---- Floating Dynamic Island Nav ---- */
+.floating-nav {
+  position: fixed;
+  top: 12px;
+  inset-inline: 12px;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.lg-pill {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 6px 6px 16px;
+  border-radius: 999px;
+}
+
+html[dir="rtl"] .lg-pill {
+  padding: 6px 16px 6px 6px;
+}
+
+.nav-brand {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: 0.01em;
+  color: var(--ivory);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[dir="rtl"] .nav-brand {
+  font-family: var(--font-ar);
+  font-style: normal;
+  font-size: 16px;
+}
+
+.nav-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--champagne);
+  box-shadow: 0 0 10px var(--champagne);
+  flex-shrink: 0;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn-lang {
+  min-height: 48px;
+  min-width: 52px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 244, 224, 0.28);
+  background: rgba(11, 9, 8, 0.42);
+  color: var(--ivory);
+  font-family: var(--font-ar);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.btn-lang:hover {
+  background: rgba(247, 241, 231, 0.16);
+  border-color: var(--champagne);
+}
+
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+
+.btn-cta:active {
+  transform: scale(0.97);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #F0D6A1 0%, #C69E60 100%);
+  color: var(--ink-dark);
+  border: 1px solid rgba(255, 244, 214, 0.72);
+  box-shadow: 0 8px 24px rgba(176, 141, 87, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #F5DFB5 0%, #D2AE72 100%);
+}
+
+.btn-glass {
+  background: rgba(247, 241, 231, 0.11);
+  color: var(--ivory);
+  border: 1px solid rgba(255, 244, 224, 0.34);
+  box-shadow: inset 0 1px 0 rgba(255, 248, 232, 0.36);
+}
+
+.btn-glass:hover {
+  background: rgba(247, 241, 231, 0.22);
+  border-color: var(--champagne);
+}
+
+/* ---- Scene 1: Full-Bleed Liquid Glass Hero ---- */
+.salon-hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 96px 16px 92px;
+  overflow: clip;
+  scroll-snap-align: start;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: -4%;
+  z-index: 0;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
+  transform: translate3d(0, calc(var(--hp, 0) * 60px), 0) scale(calc(1.04 + var(--hp, 0) * 0.08));
+  will-change: transform;
+}
+
+.hero-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(176, 141, 87, 0.18), transparent 55%),
+    linear-gradient(to bottom,
+      rgba(11, 9, 8, 0.54) 0%,
+      rgba(11, 9, 8, 0.20) 34%,
+      rgba(11, 9, 8, 0.72) 66%,
+      rgba(11, 9, 8, 0.96) 100%);
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hero-kicker {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+
+html[dir="rtl"] .hero-kicker {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 13px;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(50px, 13.5vw, 124px);
+  font-weight: 400;
+  line-height: 0.90;
+  letter-spacing: -0.025em;
+  color: var(--ivory);
+  text-shadow: 0 8px 34px rgba(0, 0, 0, 0.45);
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--champagne);
+  font-weight: 300;
+}
+
+html[dir="rtl"] .hero-title {
+  font-family: var(--font-ar);
+  font-weight: 700;
+  font-size: clamp(38px, 10.5vw, 88px);
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .hero-title em {
+  font-style: normal;
+  font-weight: 600;
+}
+
+.hero-lens {
+  border-radius: var(--r-outer);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 560px;
+}
+
+.hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  font-size: 13px;
+  color: var(--ivory);
+}
+
+.meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(11, 9, 8, 0.45);
+  border: 1px solid rgba(255, 244, 224, 0.24);
+  font-weight: 500;
+}
+
+.meta-pill .icon {
+  width: 14px;
+  height: 14px;
+  color: var(--champagne);
+}
+
+.hero-address {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(247, 241, 231, 0.88);
+  line-height: 1.45;
+}
+
+.hero-cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.hero-cta-grid .btn-gold {
+  grid-column: 1 / -1;
+}
+
+.hero-credit {
+  margin: 0;
+  font-size: 11px;
+  color: rgba(247, 241, 231, 0.72);
+}
+
+/* ---- Kinetic Champagne Marquee ---- */
+.marquee-wrap {
+  overflow: hidden;
+  border-block: 1px solid rgba(227, 195, 136, 0.22);
+  background: linear-gradient(90deg, #0E0B09 0%, #19130D 50%, #0E0B09 100%);
+  padding: 15px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 32px;
+  animation: salonMarquee 28s linear infinite;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--champagne);
+  letter-spacing: 0.04em;
+}
+
+html[dir="rtl"] .marquee-track {
+  font-family: var(--font-ar);
+  font-style: normal;
+  font-size: 16px;
+  letter-spacing: 0;
+  animation-name: salonMarqueeRTL;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-sep {
+  opacity: 0.45;
+  font-style: normal;
+}
+
+@keyframes salonMarquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes salonMarqueeRTL {
+  from { transform: translateX(0); }
+  to { transform: translateX(50%); }
+}
+
+/* ---- Scene 2: Pinned 3-Chapter Apple-Style Crossfade Stage ---- */
+.atelier-stage {
+  position: relative;
+  height: 255vh;
+  background: var(--bg);
+}
+
+.atelier-sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  width: 100%;
+  overflow: clip;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 84px 16px 86px;
+}
+
+.stage-photos {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.stage-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.atelier-stage[data-active-step="0"] .stage-photo[data-step="0"],
+.atelier-stage[data-active-step="1"] .stage-photo[data-step="1"],
+.atelier-stage[data-active-step="2"] .stage-photo[data-step="2"] {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.stage-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to bottom,
+    rgba(11, 9, 8, 0.50) 0%,
+    rgba(11, 9, 8, 0.16) 35%,
+    rgba(11, 9, 8, 0.72) 72%,
+    rgba(11, 9, 8, 0.94) 100%);
+}
+
+.stage-top-meta {
+  position: absolute;
+  top: 84px;
+  inset-inline: 16px;
+  z-index: 3;
+  max-width: 1180px;
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.stage-tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--champagne);
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(11, 9, 8, 0.58);
+  border: 1px solid rgba(255, 244, 224, 0.24);
+}
+
+html[dir="rtl"] .stage-tag {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 12px;
+}
+
+.stage-rail {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.rail-dot {
+  width: 24px;
+  height: 3px;
+  border-radius: 99px;
+  background: rgba(247, 241, 231, 0.28);
+  transition: width 350ms ease, background 350ms ease;
+}
+
+.atelier-stage[data-active-step="0"] .rail-dot[data-step="0"],
+.atelier-stage[data-active-step="1"] .rail-dot[data-step="1"],
+.atelier-stage[data-active-step="2"] .rail-dot[data-step="2"] {
+  width: 44px;
+  background: var(--champagne);
+}
+
+.stage-dock {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 600px;
+  margin-inline: auto;
+  border-radius: var(--r-outer);
+  padding: 22px;
+  min-height: 196px;
+  display: grid;
+}
+
+.stage-chapter {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition: opacity 500ms ease, transform 500ms ease;
+}
+
+.atelier-stage[data-active-step="0"] .stage-chapter[data-step="0"],
+.atelier-stage[data-active-step="1"] .stage-chapter[data-step="1"],
+.atelier-stage[data-active-step="2"] .stage-chapter[data-step="2"] {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.chapter-num {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin: 0 0 8px;
+}
+
+html[dir="rtl"] .chapter-num {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.chapter-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 6.8vw, 44px);
+  font-weight: 400;
+  line-height: 1.04;
+  color: var(--ivory);
+}
+
+html[dir="rtl"] .chapter-title {
+  font-family: var(--font-ar);
+  font-weight: 700;
+  font-size: clamp(22px, 5.5vw, 34px);
+  line-height: 1.25;
+}
+
+.chapter-copy {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: rgba(247, 241, 231, 0.88);
+}
+
+.chapter-caption {
+  margin: 12px 0 0;
+  font-size: 11px;
+  color: rgba(247, 241, 231, 0.68);
+}
+
+.chapter-caption a {
+  color: var(--champagne);
+}
+
+/* Reduced-motion / No-JS linear chapter fallback */
+@media (prefers-reduced-motion: reduce) {
+  .atelier-stage { height: auto; }
+  .atelier-sticky { position: static; height: auto; padding: 64px 16px; gap: 16px; }
+  .stage-photos { display: none; }
+  .stage-scrim { display: none; }
+  .stage-top-meta { position: static; }
+  .stage-rail { display: none; }
+  .stage-dock { display: flex; flex-direction: column; gap: 20px; }
+  .stage-chapter { opacity: 1 !important; transform: none !important; pointer-events: auto !important; }
+}
+
+html:not(.js-ready) .atelier-stage { height: auto; }
+html:not(.js-ready) .atelier-sticky { position: static; height: auto; padding: 64px 16px; }
+html:not(.js-ready) .stage-dock { display: flex; flex-direction: column; gap: 20px; }
+html:not(.js-ready) .stage-chapter { opacity: 1; transform: none; pointer-events: auto; }
+
+/* ---- Scene 3: Concentric Liquid-Glass Bento Tray ---- */
+.salon-bento-section {
+  position: relative;
+  padding: 90px 16px 40px;
+  max-width: 1180px;
+  margin-inline: auto;
+  scroll-snap-align: start;
+}
+
+.bento-head {
+  margin-bottom: 28px;
+}
+
+.bento-head h2 {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(36px, 9vw, 68px);
+  font-weight: 400;
+  line-height: 0.96;
+  color: var(--ivory);
+}
+
+.bento-head h2 em {
+  font-style: italic;
+  color: var(--champagne);
+}
+
+html[dir="rtl"] .bento-head h2 {
+  font-family: var(--font-ar);
+  font-weight: 700;
+  font-size: clamp(28px, 7vw, 48px);
+  line-height: 1.2;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.bento-tile {
+  border-radius: var(--r-outer);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .bento-tile:hover {
+    transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  }
+}
+
+.tile-eyebrow {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+
+html[dir="rtl"] .tile-eyebrow {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 12px;
+}
+
+.tile-big {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(48px, 12vw, 84px);
+  font-weight: 400;
+  line-height: 0.92;
+  color: var(--ivory);
+  font-variant-numeric: tabular-nums;
+}
+
+.tile-sub {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.tile-inner-card {
+  border-radius: var(--r-inner);
+  background: rgba(11, 9, 8, 0.45);
+  border: 1px solid rgba(255, 244, 224, 0.14);
+  padding: 14px 16px;
+}
+
+.hours-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 244, 224, 0.12);
+}
+
+.hours-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.hours-list .fri {
+  color: var(--champagne);
+  font-weight: 600;
+}
+
+.bento-phone {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  font-family: var(--font-display);
+  font-size: 30px;
+  color: var(--champagne);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.bento-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bento-ctas .btn-cta {
+  flex: 1 1 140px;
+}
+
+.bento-note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.bento-note a {
+  color: var(--champagne);
+}
+
+/* Footer */
+.salon-footer {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding: 28px 16px 36px;
+  border-top: 1px solid rgba(255, 244, 224, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.salon-footer strong {
+  color: var(--ivory);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: var(--champagne);
+  font-weight: 600;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Floating Glass Mobile Bottom Dock */
+.mobile-dock {
+  position: fixed;
+  bottom: 12px;
+  inset-inline: 12px;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+}
+
+.dock-inner {
+  width: 100%;
+  max-width: 440px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+}
+
+.dock-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 0 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ivory);
+  background: rgba(11, 9, 8, 0.34);
+  border: 1px solid rgba(255, 244, 224, 0.14);
+}
+
+.dock-btn--primary {
+  background: linear-gradient(135deg, #F0D6A1 0%, #C69E60 100%);
+  color: var(--ink-dark);
+  border-color: rgba(255, 244, 214, 0.72);
+}
+
+.dock-btn .icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* Desktop Scaling */
+@media (min-width: 769px) {
+  body {
+    padding-bottom: 40px;
+  }
+
+  .mobile-dock {
+    display: none;
+  }
+
+  .salon-hero {
+    padding: 120px 40px 56px;
+  }
+
+  .hero-inner {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .hero-copy-col {
+    max-width: 600px;
+  }
+
+  .hero-lens {
+    width: 430px;
+    padding: 24px;
+  }
+
+  .stage-dock {
+    margin-inline-start: max(40px, calc((100% - 1180px) / 2));
+    margin-inline-end: auto;
+    padding: 28px 32px;
+  }
+
+  .salon-bento-section {
+    padding: 96px 40px 56px;
+  }
+
+  .bento-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "rating rating address address"
+      "hours  hours  contact contact"
+      "hours  hours  credits credits";
+    gap: 18px;
+  }
+
+  .tile-rating  { grid-area: rating; }
+  .tile-address { grid-area: address; }
+  .tile-hours   { grid-area: hours; }
+  .tile-contact { grid-area: contact; }
+  .tile-credits { grid-area: credits; }
+
+  .salon-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 40px;
+  }
+}

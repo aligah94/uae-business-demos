@@ -1,0 +1,816 @@
+/* ============================================================
+   WORLD 3: SATWA FALCON CAFETERIA (Al Satwa, Dubai)
+   Concept: "24/7 Midnight Satwa Poster & Stacked Chai Deck"
+   Palette: Midnight Emerald #082118 -> Cardamom Saffron #F2A74B -> Daylight Cream #FFF6E8
+   Type: Bricolage Grotesque (poster display) + DM Sans + IBM Plex Sans Arabic
+   Signature Tech: Full-Bleed Poster Hero + Tilted Saffron Kinetic Ticker
+                   + Apple-Style Sticky Stacking 3-Card Photo Deck (--cover scale)
+                   + Light Cream Finale with Giant 24/7 Numeral
+                   STRICT: Landline ONLY — zero wa.me links.
+   ============================================================ */
+
+:root {
+  --emerald: #082118;
+  --emerald-2: #0F3125;
+  --saffron: #F2A74B;
+  --saffron-hi: #FFBD68;
+  --cream: #FFF6E8;
+  --cream-2: #F4E6D0;
+  --espresso: #12241C;
+  --ink-light: #FFF7EB;
+  --muted-light: rgba(255, 247, 235, 0.78);
+  --muted-dark: #43564D;
+  --amber-glass: rgba(255, 214, 158, 0.12);
+  --amber-border: rgba(255, 214, 158, 0.30);
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ar: 'IBM Plex Sans Arabic', 'DM Sans', sans-serif;
+  --r-card: 28px;
+}
+
+html {
+  background: var(--emerald);
+  color: var(--ink-light);
+  scroll-snap-type: y proximity;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--emerald);
+  color: var(--ink-light);
+  line-height: 1.55;
+  padding-bottom: 88px;
+}
+
+html[dir="rtl"] body {
+  font-family: var(--font-ar);
+}
+
+/* ---- Warm Amber Translucent Glass ---- */
+.warm-glass {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(155deg, rgba(255, 216, 166, 0.18) 0%, rgba(16, 46, 35, 0.56) 100%);
+  -webkit-backdrop-filter: blur(12px) saturate(175%);
+  backdrop-filter: blur(12px) saturate(175%);
+  border: 1px solid var(--amber-border);
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.38),
+    inset 0 1.5px 0 rgba(255, 238, 206, 0.45),
+    inset 0 -1px 0 rgba(255, 214, 158, 0.10);
+}
+
+.warm-glass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(260px circle at var(--mx, 30%) var(--my, 15%), rgba(242, 167, 75, 0.24), transparent 58%);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .warm-glass {
+    background: #102D22 !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+/* ---- Floating Warm-Glass Pill Nav ---- */
+.floating-nav {
+  position: fixed;
+  top: 12px;
+  inset-inline: 12px;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.rest-pill {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 780px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 6px 6px 14px;
+  border-radius: 999px;
+  background: linear-gradient(155deg, rgba(12, 46, 34, 0.86) 0%, rgba(8, 33, 24, 0.82) 100%);
+}
+
+html[dir="rtl"] .rest-pill {
+  padding: 6px 14px 6px 6px;
+}
+
+.rest-brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  gap: 8px;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink-light);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[dir="rtl"] .rest-brand {
+  font-family: var(--font-ar);
+  font-weight: 700;
+}
+
+.beacon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.20);
+  border: 1px solid rgba(52, 211, 153, 0.55);
+  color: #86EFAC;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.beacon-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34D399;
+  animation: livePulse 2s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.45); opacity: 0.45; }
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn-lang {
+  min-height: 48px;
+  min-width: 52px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 224, 178, 0.34);
+  background: rgba(8, 33, 24, 0.52);
+  color: var(--ink-light);
+  font-family: var(--font-ar);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-rest {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.btn-rest:active { transform: scale(0.97); }
+
+.btn-saffron {
+  background: var(--saffron);
+  color: var(--espresso);
+  border: 1px solid #FFD69C;
+  box-shadow: 0 10px 26px rgba(242, 167, 75, 0.32);
+}
+
+.btn-saffron:hover { background: var(--saffron-hi); }
+
+.btn-emerald {
+  background: var(--emerald);
+  color: var(--ink-light);
+  border: 1px solid var(--emerald-2);
+}
+
+.btn-warm-ghost {
+  background: rgba(255, 247, 235, 0.12);
+  color: var(--ink-light);
+  border: 1px solid rgba(255, 224, 178, 0.38);
+}
+
+.btn-cream-ghost {
+  background: #FFFFFF;
+  color: var(--espresso);
+  border: 1.5px solid rgba(18, 36, 28, 0.24);
+}
+
+/* ---- Scene 1: Full-Bleed 24/7 Poster Hero ---- */
+.rest-hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 96px 16px 92px;
+  overflow: clip;
+  scroll-snap-align: start;
+}
+
+.rest-hero-bg {
+  position: absolute;
+  inset: -4%;
+  z-index: 0;
+}
+
+.rest-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+  transform: translate3d(0, calc(var(--hp, 0) * 56px), 0) scale(calc(1.03 + var(--hp, 0) * 0.08));
+  will-change: transform;
+}
+
+.rest-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse at 18% 22%, rgba(242, 167, 75, 0.20), transparent 52%),
+    linear-gradient(to bottom,
+      rgba(8, 33, 24, 0.56) 0%,
+      rgba(8, 33, 24, 0.22) 32%,
+      rgba(8, 33, 24, 0.78) 68%,
+      rgba(8, 33, 24, 0.98) 100%);
+}
+
+.rest-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1140px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.poster-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.poster-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(8, 33, 24, 0.65);
+  border: 1px solid rgba(255, 214, 158, 0.42);
+  color: var(--saffron);
+}
+
+.poster-chip--solid {
+  background: var(--saffron);
+  color: var(--espresso);
+  border-color: var(--saffron);
+}
+
+.rest-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(46px, 13.5vw, 126px);
+  font-weight: 800;
+  line-height: 0.87;
+  letter-spacing: -0.04em;
+  color: var(--ink-light);
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.42);
+}
+
+.rest-title span.saffron {
+  color: var(--saffron);
+}
+
+html[dir="rtl"] .rest-title {
+  font-family: var(--font-ar);
+  font-size: clamp(36px, 10.5vw, 84px);
+  line-height: 1.12;
+  letter-spacing: 0;
+}
+
+.rest-hero-dock {
+  border-radius: var(--r-card);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 560px;
+}
+
+.rest-hero-addr {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-light);
+}
+
+.rest-cta-pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.rest-landline-tag {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #FFD69C;
+}
+
+.rest-credit {
+  margin: 0;
+  font-size: 11px;
+  color: rgba(255, 247, 235, 0.72);
+}
+
+/* ---- Tilted Saffron Kinetic Ticker Ribbon ---- */
+.ticker-band {
+  background: var(--emerald);
+  padding: 18px 0 28px;
+  overflow: hidden;
+}
+
+.marquee-wrap {
+  background: var(--saffron);
+  color: var(--espresso);
+  padding: 12px 0;
+  transform: rotate(-1.2deg) scale(1.04);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 28px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  animation: restTicker 24s linear infinite;
+}
+
+html[dir="rtl"] .marquee-track {
+  font-family: var(--font-ar);
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 16px;
+  animation-name: restTickerRTL;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes restTicker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes restTickerRTL {
+  from { transform: translateX(0); }
+  to { transform: translateX(50%); }
+}
+
+/* ---- Scene 2: Apple-Style Sticky Stacking 3-Card Photo Deck ---- */
+.deck-section {
+  background: linear-gradient(180deg, var(--emerald) 0%, #0D2D21 68%, var(--cream) 100%);
+  padding: 40px 16px 84px;
+}
+
+.deck-head {
+  max-width: 980px;
+  margin-inline: auto;
+  margin-bottom: 28px;
+}
+
+.deck-eyebrow {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--saffron);
+}
+
+html[dir="rtl"] .deck-eyebrow {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.deck-head h2 {
+  margin: 6px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 8.5vw, 60px);
+  font-weight: 800;
+  line-height: 0.96;
+  color: var(--ink-light);
+}
+
+html[dir="rtl"] .deck-head h2 {
+  font-family: var(--font-ar);
+  line-height: 1.2;
+}
+
+.deck-stack {
+  max-width: 980px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-bottom: 20px;
+}
+
+.stack-card {
+  position: sticky;
+  border-radius: var(--r-card);
+  overflow: hidden;
+  border: 1px solid rgba(255, 224, 178, 0.34);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+  transform-origin: center top;
+  transform: scale(calc(1 - var(--cover, 0) * 0.055));
+  transition: transform 120ms linear;
+  background: #0F2E23;
+}
+
+.stack-card:nth-child(1) { top: 82px; z-index: 1; }
+.stack-card:nth-child(2) { top: 100px; z-index: 2; }
+.stack-card:nth-child(3) { top: 118px; z-index: 3; }
+
+.stack-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.stack-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stack-num {
+  position: absolute;
+  top: 14px;
+  inset-inline-start: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--saffron);
+  color: var(--espresso);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.stack-body {
+  padding: 20px;
+  color: var(--ink-light);
+}
+
+.stack-body h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 6vw, 36px);
+  font-weight: 800;
+  line-height: 1.04;
+}
+
+html[dir="rtl"] .stack-body h3 {
+  font-family: var(--font-ar);
+  line-height: 1.25;
+}
+
+.stack-body p {
+  margin: 0;
+  font-size: 14.5px;
+  color: rgba(255, 247, 235, 0.88);
+}
+
+.stack-caption {
+  margin-top: 12px !important;
+  font-size: 11px !important;
+  color: rgba(255, 247, 235, 0.68) !important;
+}
+
+.stack-caption a {
+  color: var(--saffron);
+}
+
+/* ---- Scene 3: Daylight Warm Cream Finale ---- */
+.cream-finale {
+  background: var(--cream);
+  color: var(--espresso);
+  padding: 90px 16px 56px;
+  scroll-snap-align: start;
+}
+
+.finale-inner {
+  max-width: 1140px;
+  margin-inline: auto;
+  display: grid;
+  gap: 24px;
+}
+
+.giant-24 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.giant-num {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(82px, 24vw, 196px);
+  font-weight: 800;
+  line-height: 0.82;
+  letter-spacing: -0.055em;
+  color: var(--emerald);
+}
+
+.giant-sub {
+  margin: 6px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--muted-dark);
+}
+
+.cream-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.cream-card {
+  border-radius: 22px;
+  padding: 22px;
+  background: #FFFFFF;
+  border: 1px solid rgba(18, 36, 28, 0.12);
+  box-shadow: 0 12px 30px rgba(18, 36, 28, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cream-card--notice {
+  background: var(--cream-2);
+  border: 1.5px solid rgba(18, 36, 28, 0.18);
+}
+
+.cream-kicker {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #0D5C3F;
+}
+
+html[dir="rtl"] .cream-kicker {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 12px;
+}
+
+.cream-hours {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.cream-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(18, 36, 28, 0.10);
+}
+
+.cream-hours li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.cream-phone {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--emerald);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.cream-text {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted-dark);
+  line-height: 1.55;
+}
+
+.cream-text a {
+  color: #0D5C3F;
+  font-weight: 700;
+}
+
+.cream-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cream-ctas .btn-rest {
+  flex: 1 1 150px;
+}
+
+/* Footer */
+.rest-footer {
+  background: var(--emerald);
+  color: var(--muted-light);
+  padding: 28px 16px 36px;
+}
+
+.rest-footer-inner {
+  max-width: 1140px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 13px;
+}
+
+.rest-footer strong {
+  color: var(--ink-light);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: var(--saffron);
+  font-weight: 700;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Floating 2-Action Mobile Dock (ZERO WhatsApp) */
+.mobile-dock {
+  position: fixed;
+  bottom: 12px;
+  inset-inline: 12px;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+}
+
+.dock-inner {
+  width: 100%;
+  max-width: 400px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+  background: linear-gradient(155deg, rgba(12, 46, 34, 0.90) 0%, rgba(8, 33, 24, 0.88) 100%);
+}
+
+.dock-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-light);
+  background: rgba(8, 33, 24, 0.45);
+  border: 1px solid rgba(255, 224, 178, 0.28);
+}
+
+.dock-btn--primary {
+  background: var(--saffron);
+  color: var(--espresso);
+  border-color: #FFD69C;
+}
+
+/* Desktop Scaling */
+@media (min-width: 769px) {
+  body { padding-bottom: 0; }
+  .mobile-dock { display: none; }
+
+  .rest-hero {
+    padding: 120px 40px 56px;
+  }
+
+  .rest-hero-inner {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .rest-cta-pair {
+    grid-template-columns: 1.3fr 1fr;
+  }
+
+  .deck-section {
+    padding: 72px 40px 110px;
+  }
+
+  .stack-card {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+  }
+
+  .stack-media {
+    aspect-ratio: 4 / 3;
+    height: 100%;
+  }
+
+  .stack-body {
+    padding: 36px;
+  }
+
+  .cream-finale {
+    padding: 72px 40px 80px;
+  }
+
+  .finale-inner {
+    grid-template-columns: 0.72fr 1.28fr;
+    align-items: start;
+    gap: 48px;
+  }
+
+  .cream-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cream-card--wide {
+    grid-column: 1 / -1;
+  }
+
+  .rest-footer {
+    padding-inline: 40px;
+  }
+
+  .rest-footer-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rest-hero-bg img,
+  .stack-card {
+    transform: none !important;
+  }
+  .stack-card {
+    position: static;
+  }
+  .marquee-wrap {
+    transform: none;
+  }
+}
