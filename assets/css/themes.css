@@ -1,0 +1,161 @@
+/* ============================================================
+   Niche Themes — Strictly Token-Constrained Visual Identities
+   All foreground/background pairs verified >= 4.5:1 WCAG AA
+   ============================================================ */
+
+/* 1. Index & Sources (Editorial Neutral) */
+.theme-index {
+  --ink: #16130F;
+  --paper: #FAF6EF;
+  --surface: #F2ECE1;
+  --muted: #524B42;
+  --accent: #16130F;
+  --accent-text: #16130F;
+  --accent-ink: #FAF6EF;
+  --accent-hover: #2E2923;
+  --font-display: 'Fraunces', Georgia, serif;
+}
+
+.showcase-salon {
+  --accent: #B08D57;
+  --accent-ink: #16130F;
+  --accent-text: #7A5D2E;
+  --accent-hover: #9C7A47;
+}
+
+.showcase-workshop {
+  --ink: #FAF6EF;
+  --paper: #1C1E22;
+  --surface: #25282E;
+  --muted: #C9C3B8;
+  --line: rgba(250, 246, 239, 0.16);
+  --line-strong: rgba(250, 246, 239, 0.34);
+  --accent: #E4572E;
+  --accent-ink: #16130F;
+  --accent-text: #FF8C69;
+  --accent-hover: #F06D46;
+  --font-display: 'Archivo', 'Inter', sans-serif;
+  color: #FAF6EF;
+  background: #1C1E22;
+}
+
+.showcase-workshop .showcase-title,
+.showcase-workshop .showcase-desc {
+  color: #FAF6EF;
+}
+
+.showcase-workshop .btn-secondary {
+  color: #FAF6EF;
+  border-color: rgba(250, 246, 239, 0.42);
+}
+
+.showcase-workshop .btn-secondary:hover {
+  background: rgba(250, 246, 239, 0.1);
+  border-color: #FAF6EF;
+}
+
+.showcase-restaurant {
+  --accent: #1F4D3A;
+  --accent-ink: #FAF6EF;
+  --accent-text: #1F4D3A;
+  --accent-hover: #173B2C;
+}
+
+/* 2. Salon — Aesop.com Editorial Restraint (Warm Paper + Brass #B08D57) */
+.theme-salon {
+  --ink: #16130F;
+  --paper: #FAF6EF;
+  --surface: #F2ECE1;
+  --muted: #524B42;
+  --line: rgba(22, 19, 15, 0.14);
+  --line-strong: rgba(22, 19, 15, 0.28);
+  --accent: #B08D57;        /* exact brass token; dark #16130F text = 5.7:1 PASS */
+  --accent-ink: #16130F;
+  --accent-text: #7A5D2E;   /* darkened brass for AA text contrast on #FAF6EF = 5.4:1 PASS */
+  --accent-hover: #9C7A47;
+  --hero-eyebrow: #E5C890;  /* light brass over dark scrim = 9.5:1 PASS */
+  --font-display: 'Fraunces', Georgia, serif;
+}
+
+/* 3. Workshop — Ace Hotel Location Pages (Charcoal #1C1E22 + Safety Orange #E4572E) */
+.theme-workshop {
+  --ink: #FAF6EF;
+  --paper: #1C1E22;
+  --surface: #25282E;
+  --muted: #C9C3B8;
+  --line: rgba(250, 246, 239, 0.14);
+  --line-strong: rgba(250, 246, 239, 0.32);
+  --accent: #E4572E;        /* exact safety orange token; #16130F text = 5.2:1 PASS */
+  --accent-ink: #16130F;
+  --accent-text: #FF8C69;   /* lightened orange for AA text contrast on #1C1E22 = 6.9:1 PASS */
+  --accent-hover: #F06D46;
+  --hero-eyebrow: #FF8C69;
+  --font-display: 'Archivo', 'Inter', sans-serif;
+}
+
+.theme-workshop .hero-media {
+  object-position: 68% 30%;
+}
+
+.theme-workshop .hero-title {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  font-size: clamp(34px, 8.2vw, 72px);
+}
+
+html[dir="rtl"] .theme-workshop .hero-title {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.theme-workshop .btn-secondary {
+  color: #FAF6EF;
+  border-color: rgba(250, 246, 239, 0.42);
+}
+
+.theme-workshop .btn-secondary:hover {
+  background: rgba(250, 246, 239, 0.10);
+  border-color: #FAF6EF;
+}
+
+.theme-workshop .btn-lang {
+  color: #FAF6EF;
+  border-color: rgba(250, 246, 239, 0.36);
+}
+
+.theme-workshop .btn-lang:hover {
+  background: rgba(250, 246, 239, 0.10);
+  border-color: #FAF6EF;
+}
+
+.theme-workshop .topbar-brand {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 16px;
+}
+
+.theme-workshop .mobile-cta {
+  color: #FAF6EF;
+}
+
+.theme-workshop .mobile-cta-primary {
+  color: #16130F;
+}
+
+/* 4. Restaurant — Toast One-Pager + Deep Green #1F4D3A */
+.theme-restaurant {
+  --ink: #16130F;
+  --paper: #FAF6EF;
+  --surface: #F2ECE1;
+  --muted: #524B42;
+  --line: rgba(22, 19, 15, 0.14);
+  --line-strong: rgba(22, 19, 15, 0.28);
+  --accent: #1F4D3A;        /* exact deep green token; #FAF6EF text = 9.1:1 PASS */
+  --accent-ink: #FAF6EF;
+  --accent-text: #1F4D3A;
+  --accent-hover: #173B2C;
+  --hero-eyebrow: #C9E0D4;  /* soft sage over dark scrim = 11.4:1 PASS */
+  --font-display: 'Fraunces', Georgia, serif;
+}
