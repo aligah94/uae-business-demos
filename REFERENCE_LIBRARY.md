@@ -72,6 +72,7 @@ Because `aligah94/uae-business-demos` is a **public GitHub Pages repository**:
 | 25 | Adrien Quéchon 2026 — CSSDA Record | `https://www.cssdesignawards.com/sites/adrien-quechon-2026-website/50647/` | `HTTP 202` | `nginx` HTTP 202 bot-gate; `adrienquechon.com` DNS `NXDOMAIN` | `HTTP 202 WAF Gate on CSSDA / Standalone Live URL UNVERIFIED` |
 | 26 | Olivier Ouendeno Portfolio 2025 — FWA | `https://thefwa.com/cases/olivier-ouendeno-portfolio-2025-p2` -> `https://legacy.thefwa.com/cases/olivier-ouendeno-portfolio-2025-p2` | `404` -> `200` | `thefwa.com` 404 due to Nov 3, 2026 FWA archive migration; `legacy.thefwa.com` returns `HTTP 200` | `HTTP 200 Verified on legacy.thefwa.com 2026-12-29` |
 | 27 | Carter Ogunsola Portfolio 2026 — FWA + Live | `https://legacy.thefwa.com/cases/carter-ogunsola-portfolio-2026` & `https://carterogunsola.com/` | `HTTP 200` | Both official FWA archive & live portfolio return `HTTP 200` | `HTTP 200 Verified (Live + FWA Archive) 2026-12-29` |
+| 28 | Vanta Supply — Best Animated Websites article | `https://vanta.supply/articles/best-animated-websites` | `Fetched 2027-01-01` | Live article content retrieved via web fetch | `Verified 2027-01-01 (added as R24)` |
 
 ---
 
@@ -586,6 +587,22 @@ Because `aligah94/uae-business-demos` is a **public GitHub Pages repository**:
 - **UAE Niche Mapping:**
   - **Best Fit:** `salon/barber` (**Dark-Act `#1E1E1E` Surface & `01 / 04` Section Counter for `/salon/` V4**), `workshop/auto`, `real estate`.
   - **Why It Converts in UAE:** Proves that an FWA 2026 winner can combine elite motion craft (`Lenis` + live index counter) with semantic HTML, skip-links, and WCAG AAA dark-mode legibility.
+
+---
+
+#### R24. Vanta Supply — "The best animated websites: 20 examples and why they work" (`vanta.supply/articles/best-animated-websites`)
+
+- **Why added (gap fix, 2027-01-01):** Ibrahim's reference list named *vanta.supply best animated websites*; dossier R07 documents `vanta.com` / `vantajs.com`, which are different products. This dossier closes that gap.
+- **Reference URL:** `https://vanta.supply/articles/best-animated-websites` — read via live fetch on `2027-01-01` (article by Danny Stuart, © 2026 Vanta Supply). Root `https://vanta.supply/` also fetched `2027-01-01`.
+- **Core thesis extracted:** Classify every motion by *the job it does* — (1) opens the page, (2) tells the story (scroll-driven; stop scrolling and it stops), (3) holds the background (too slow to notice), (4) reacts to you, (5) is the site. If a page would say as much standing still, the motion is decoration.
+- **Flows / Features Extracted (original paraphrase, no assets copied):**
+  - *Money in Check* — "set the scene before the first scroll": one strong metaphor told in objects rather than adjectives.
+  - *Locomotive Dynasty* — when content has chapters/seasons, let the scroll turn the pages.
+  - *Agent Card* — make one element acknowledge the visitor (cursor-aware reply on a single hero element).
+  - *Stripe / Marble* — a holding background moves too slowly to draw attention; one modelled thing behind the wordmark beats motion sprinkled everywhere.
+  - Working rule: **max two motion-heavy moments per page, everything else calm**; each survivor must be explainable in one sentence.
+  - Weight reality check quoted by the article from its own demos: ambient CSS ≈ 4.4 KB, full three.js ≈ 182 KB before scene code — prefer the cheap option.
+- **UAE Niche Mapping:** `salon/barber` — the single-object metaphor (barber mirror) + scroll-turned chapters + one cursor-aware element is used in `/salon/` V5 "The Mirror at #226".
 
 ---
 
