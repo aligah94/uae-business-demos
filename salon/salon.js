@@ -1112,15 +1112,38 @@
       gsap.ticker.lagSmoothing(0);
     }
 
-    /* Chrome progress hairline & top bar backdrop */
+    const chapterSections = Array.from(document.querySelectorAll('main > section[data-chapter]'));
+    const navAnchors = Array.from(document.querySelectorAll('.bar-nav a'));
+    function syncActiveChapter() {
+      if (!chapterSections.length) return;
+      const probeY = window.innerHeight * 0.46;
+      let activeSec = chapterSections[0];
+      for (let i = 0; i < chapterSections.length; i++) {
+        if (chapterSections[i].getBoundingClientRect().top <= probeY) {
+          activeSec = chapterSections[i];
+        }
+      }
+      body.dataset.tone = activeSec.dataset.tone || 'night';
+      if (chapterNowEl) chapterNowEl.textContent = activeSec.dataset.chapter || '01';
+      const id = `#${activeSec.id}`;
+      navAnchors.forEach((a) => {
+        if (a.getAttribute('href') === id) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    }
+
+    /* Chrome progress hairline, top bar backdrop & stateless chapter/tone sync */
     ScrollTrigger.create({
       start: 0,
       end: 'max',
       onUpdate: (self) => {
         if (progFill) progFill.style.transform = `scaleX(${self.progress.toFixed(4)})`;
         if (barEl) barEl.classList.toggle('is-solid', self.scroll() > 48);
-      }
+        syncActiveChapter();
+      },
+      onRefresh: syncActiveChapter
     });
+    window.addEventListener('scroll', syncActiveChapter, { passive: true });
 
     /* (a) S0 -> S1 Preloader-to-Hero Mirror Handoff */
     const initialBox = syncArchOverlay();
@@ -1258,29 +1281,6 @@
         if (tween) tween.kill();
         gsap.set(actsTrack, { clearProps: 'transform' });
       };
-    });
-
-    /* Section theme shifts (Night -> Mirror-Room Ivory -> Night) & live N° chapter index
-       Registered AFTER pinned triggers with refreshPriority: -1 so pin-spacer offsets are included */
-    const navAnchors = Array.from(document.querySelectorAll('.bar-nav a'));
-    document.querySelectorAll('main > section[data-chapter]').forEach((sec) => {
-      const activate = () => {
-        body.dataset.tone = sec.dataset.tone || 'night';
-        if (chapterNowEl) chapterNowEl.textContent = sec.dataset.chapter || '01';
-        const id = `#${sec.id}`;
-        navAnchors.forEach((a) => {
-          if (a.getAttribute('href') === id) a.setAttribute('aria-current', 'true');
-          else a.removeAttribute('aria-current');
-        });
-      };
-      ScrollTrigger.create({
-        trigger: sec,
-        start: 'top 52%',
-        end: 'bottom 48%',
-        refreshPriority: -1,
-        onEnter: activate,
-        onEnterBack: activate
-      });
     });
 
     /* S4 — Schematic Route Path Scroll Scrub */
